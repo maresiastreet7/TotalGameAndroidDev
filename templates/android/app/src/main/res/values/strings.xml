@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lumen Relay</string>
+    <string name="ready">Tap the lit diamond. How many in 20 seconds?</string>
+    <string name="play">Start round</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="again">Play again</string>
+    <string name="score">Hits %1$d  ·  %2$ds  ·  Best %3$d</string>
+    <string name="paused">Round paused</string>
+    <string name="over">Time up! Hits %1$d  ·  Best %2$d</string>
+    <string name="target">Lit diamond</string>
+    <string name="empty">Empty cell</string>
+</resources>

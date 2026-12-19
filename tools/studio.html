@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>TotalGame Android Dev · Studio</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f3f6ff;--muted:#b4c3db;--mint:#83f4cf;--gold:#ffcd83;--bg:#0b1121;--panel:#131e34;--edge:#2b3a56}
+body{margin:0 auto;max-width:1180px;padding:26px 30px 60px;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,nav,.filters,footer,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}
+header{margin-bottom:20px}
+header b,small,.meta{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:1px}
+header b{color:var(--mint)}
+svg{width:100%;height:auto;display:block}
+nav{margin:26px 0;border-bottom:1px solid var(--edge)}
+button,input,select,textarea{font:inherit;border:1px solid var(--edge);background:#101a2d;color:var(--ink);padding:11px 15px;border-radius:10px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,a:hover{color:var(--mint);border-color:var(--mint)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav button{padding:10px 0 15px;margin-right:14px;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;border-radius:0;font-weight:650}
+nav [aria-pressed=true]{color:var(--mint);border-color:currentColor}
+#language{font-size:14px;padding:6px 12px}
+.filters>*{flex:1 1 200px;min-width:0}
+.filters input{flex:2 1 280px}
+.filters label{flex:0 0 auto}
+input[type=checkbox]{accent-color:var(--mint)}
+#count{color:var(--muted);margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+article,.box{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:22px;min-width:0}
+article{display:flex;flex-direction:column;align-items:flex-start}
+.meta{color:var(--mint);letter-spacing:.3px}
+small{color:var(--muted);letter-spacing:0}
+article a{font-size:1.16rem;font-weight:700;line-height:1.25;color:var(--ink);margin:12px 0 0;text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+article p{margin:14px 0}
+article aside{color:var(--muted);font-size:.92rem;margin:0 0 22px}
+article aside{border-left:2px solid var(--gold);padding-left:12px}
+article footer{margin-top:auto;border-top:1px solid var(--edge);width:100%;padding-top:14px}
+.warn{color:var(--gold)}
+#more{margin:24px auto;display:block}
+[hidden]{display:none!important}
+#form{max-width:840px;margin:auto}
+h1{font-size:1.75rem;margin:.5em 0;line-height:1.2}
+p{color:#d8e2f5}
+.box{margin:14px 0}
+.box label{display:block;font-weight:600;margin:0 0 6px}
+.box input,.box select,textarea{display:block;width:100%;margin:7px 0 12px}
+textarea{resize:vertical;min-height:74px}
+.box p{margin:0;color:var(--muted);font-size:.93rem}
+.primary,.primary:hover{color:var(--bg);background:var(--mint);font-weight:bold}
+code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border:1px dashed var(--edge);color:var(--mint);margin:16px 0;font-size:14px}
+body>footer{color:var(--muted);margin-top:42px}
+footer a{color:inherit}
+@media(max-width:600px){body{padding:14px}nav{gap:8px;margin:12px 0}article,.box{padding:17px}nav button{margin-right:8px}header b{font-size:11px}header{margin-bottom:12px}}
+</style>
+<header><b>◆ &nbsp; TOTALGAME / STUDIO</b><button id="language">English</button></header>
+{{banner}}
+<nav>
+<button id="browse" aria-pressed="true" data-i="browse"></button>
+<button id="plan" aria-pressed="false" data-i="plan"></button>
+</nav>
+<main>
+<section id="catalog">
+<div class="filters">
+<input id="query" type="search" autocomplete="off">
+<select id="category"></select>
+<select id="license"></select>
+<label><input id="active" type="checkbox" checked> <span data-i="active"></span></label>
+</div>
+<p id="count" aria-live="polite"></p>
+<div id="results" class="grid"></div>
+<button id="more" data-i="more"></button>
+</section>
+<form id="form" hidden>
+<h1 data-i="heading"></h1>
+<p data-i="intro"></p>
+<div class="box">
+<label for="kind" data-i="type"></label><select id="kind"><option value="game" data-i="game"></option><option value="app">App</option></select>
+<label for="name" data-i="name"></label><input id="name" required maxlength="60" placeholder="Lumen Relay">
+<label for="package" data-i="package"></label><input id="package" required maxlength="150" pattern="[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+" placeholder="dev.example.lumen">
+</div>
+<div id="questions"></div>
+<button class="primary" data-i="save" type="submit"></button>
+<p id="feedback" aria-live="polite"></p>
+<p data-i="after"></p>
+<code>python3 tg.py run --brief brief.json --out out/project --codex</code>
+<p data-i="notice"></p>
+</form>
+</main>
+<footer><small id="date"></small><a href="https://github.com/maresiastreet7/TotalGameAndroidDev" target="_blank" rel="noopener">GitHub</a></footer>
+<script>
+const data={{projects}}, prompts={{questions}}
+const $=id=>document.getElementById(id)
+const labels={
+  browse:['Catálogo','Catalog'],plan:['Cuestionario','Questionnaire'],active:['Ocultar archivados','Hide archives'],
+  more:['Mostrar más','Show more'],all:['Todas las categorías','All categories'],license:['Todas las licencias','All licenses'],
+  query:['Buscar por nombre o uso…','Search by name or use…'],archived:['Archivado','Archived'],review:['Revisar licencia','Review license'],
+  count:['repositorios','repositories'],matches:['resultados','matches'],categories:['categorías','categories'],
+  heading:['Prepara el encargo para la IA','Prepare your AI brief'],
+  intro:['Solo necesitas nombre, identificador y objetivo. Deja en blanco las demás respuestas para que el agente use los supuestos indicados. Evita secretos y datos personales.',
+    'Only the name, package and goal are required. Leave other answers blank to use the assumptions shown. Keep secrets and personal information out.'],
+  type:['Tipo de proyecto','Project type'],game:['Juego','Game'],name:['Nombre visible','Display name'],package:['Identificador de Android','Android package ID'],
+  save:['Descargar brief.json','Download brief.json'],default:['Por defecto','Default'],
+  after:['Guarda el archivo en la raíz del repositorio. Con el SDK y Codex CLI configurados, ejecuta el comando en esa carpeta.',
+         'Save the file in the repository root. With the SDK and Codex CLI set up, run this command in that folder.'],
+  notice:['El formulario se ejecuta en tu dispositivo. Al usar --codex compartes el encargo con el proveedor configurado. Omite esa opción para compilar solo la plantilla.',
+          'The form runs on your device. Using --codex shares the brief with the configured provider. Omit that option to build only the starter.'],
+  saved:['Descarga iniciada.','Download started.'],required:['Revisa este campo.','Check this field.'],
+  invalid:['Usa letras, números, espacios y signos sencillos. Empieza por una letra o un número.','Use letters, numbers, spaces and simple punctuation. Start with a letter or number.']
+}
+let lang='es', limit=18
+const answers={}
+const t=key=>labels[key][lang==='es'?0:1]
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+function node(tag,text,cls=''){
+  const el=document.createElement(tag)
+  el.textContent=text
+  el.className=cls
+  return el
+}
+function options(id,values){
+  const el=$(id), old=el.value
+  el.replaceChildren(...values.map(([label,value])=>new Option(label,value)))
+  el.value=old
+}
+function render(){
+  const query=normalize($('query').value.trim()), category=$('category').value, license=$('license').value
+  const hits=[]
+  data.sections.forEach((section,i)=>{
+    if(category && category!==String(i))return
+    for(const repo of section.repos){
+      if($('active').checked && repo.archived || license && license!==repo.license)continue
+      if(!normalize([section[lang],repo.repo,...repo[lang]].join(' ')).includes(query))continue
+      hits.push([section,repo])
+    }
+  })
+  $('count').textContent=hits.length+' '+t('matches')+'  /  '+data.sections.reduce((n,s)=>n+s.repos.length,0)+' '+t('count')
+  $('results').replaceChildren()
+  for(const [section,item] of hits.slice(0,limit)){
+    const card=node('article',''), link=node('a',item.repo)
+    link.href='https://github.com/'+item.repo
+    link.target='_blank'
+    link.rel='noopener'
+    const foot=node('footer','')
+    const license=item.license==='NOASSERTION'?node('small','! '+t('review'),'warn'):node('small',item.license)
+    foot.append(license,node('small',item.pushed))
+    card.append(node('span',section[lang],'meta'),link,node('p',item[lang][0]),node('aside',item[lang][1]))
+    if(item.archived)card.append(node('p','! '+t('archived'),'warn'))
+    card.append(foot)
+    $('results').append(card)
+  }
+  $('more').hidden=hits.length<=limit
+}
+function form(){
+  $('questions').replaceChildren()
+  prompts.filter(p=>!p.type||p.type===$('kind').value).forEach((p,i)=>{
+    const box=node('div','','box'), [label,defaultValue]=p[lang]
+    const title=node('label',String(i+1).padStart(2,'0')+'  /  '+label), field=node('textarea','')
+    field.id='q-'+p.key
+    title.htmlFor=field.id
+    field.maxLength=4000
+    field.required=!defaultValue
+    field.value=answers[p.key]||''
+    field.oninput=()=>{answers[p.key]=field.value;field.setCustomValidity('')}
+    box.append(title,field)
+    if(defaultValue)box.append(node('p',t('default')+' · '+defaultValue))
+    $('questions').append(box)
+  })
+}
+function translate(){
+  document.documentElement.lang=lang
+  document.querySelectorAll('[data-i]').forEach(x=>x.textContent=t(x.dataset.i))
+  $('language').textContent=lang==='es'?'English':'Español'
+  $('query').placeholder=t('query')
+  $('query').setAttribute('aria-label',t('query'))
+  $('category').setAttribute('aria-label',t('all'))
+  $('license').setAttribute('aria-label',t('license'))
+  options('category',[[t('all'),''],...data.sections.map((s,i)=>[s[lang],String(i)])])
+  const ids=[...new Set(data.sections.flatMap(s=>s.repos.map(r=>r.license)))].sort()
+  options('license',[[t('license'),''],...ids.map(id=>[id==='NOASSERTION'?t('review'):id,id])])
+  $('date').textContent=data.checked+'  /  '+data.sections.length+' '+t('categories')
+  $('feedback').textContent=''
+  render()
+  form()
+}
+function switchPage(showForm){
+  $('form').hidden=!showForm
+  $('catalog').hidden=showForm
+  $('browse').setAttribute('aria-pressed',String(!showForm))
+  $('plan').setAttribute('aria-pressed',String(showForm))
+}
+$('form').onsubmit=event=>{
+  event.preventDefault()
+  const name=$('name').value.trim(), type=$('kind').value
+  const brief={type,lang,name,package:$('package').value}
+  if(!/^[\p{L}\p{N}][\p{L}\p{N}_ .&'’+()!-]*$/u.test(name)){
+    $('name').setCustomValidity(t('invalid'));$('name').reportValidity();return
+  }
+  if(!$('q-goal').value.trim()){
+    $('q-goal').setCustomValidity(t('required'));$('q-goal').reportValidity();return
+  }
+  for(const p of prompts){
+    if((!p.type||p.type===type)&&answers[p.key]?.trim())brief[p.key]=answers[p.key].trim()
+  }
+  const link=document.createElement('a')
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(brief,null,2)],{type:'application/json'}))
+  link.download='brief.json'
+  link.click()
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+  $('feedback').textContent=t('saved')
+}
+$('name').oninput=()=>$('name').setCustomValidity('')
+$('kind').onchange=form
+$('language').onclick=()=>{lang=lang==='es'?'en':'es';translate()}
+$('browse').onclick=()=>switchPage(false)
+$('plan').onclick=()=>switchPage(true)
+for(const id of ['query','category','active','license'])$(id).oninput=()=>{limit=18;render()}
+$('more').onclick=()=>{limit+=18;render()}
+translate()
+</script>
+</html>

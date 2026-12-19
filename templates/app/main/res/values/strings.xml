@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lumen Relay</string>
+    <string name="total">%1$d</string>
+    <string name="description">Count completed tasks on this device.</string>
+    <string name="increment">Add one</string>
+    <string name="undo">Undo one</string>
+</resources>

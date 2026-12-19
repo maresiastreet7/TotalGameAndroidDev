@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.gradle/
+.kotlin/
+local.properties
+build/
+out/
+/studio.html
+brief.json
+.env
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab

@@ -1,0 +1,2925 @@
+{
+  "checked": "2026-12-19",
+  "sections": [
+    {
+      "es": "Arquitectura y ejemplos",
+      "en": "Architecture and samples",
+      "repos": [
+        {
+          "repo": "android/nowinandroid",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Estudia cómo una aplicación modular de noticias organiza las funciones y comparte datos entre pantallas.",
+            "Ejecuta demoDebug con datos locales porque el servidor de producción es privado."
+          ],
+          "en": [
+            "Study how a modular news app organizes features and shares data across screens.",
+            "Run demoDebug with local data because the production server is private."
+          ]
+        },
+        {
+          "repo": "android/architecture-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Sigue el recorrido de una tarea desde la pantalla de Compose hasta el repositorio y Room.",
+            "La fuente remota es simulada, así que tendrás que implementar la integración con tu servidor."
+          ],
+          "en": [
+            "Trace a task from the Compose screen through the repository to Room.",
+            "The remote source is simulated, so you’ll need to implement integration with your server."
+          ]
+        },
+        {
+          "repo": "android/architecture-templates",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Inicia una aplicación con arquitectura por capas, interfaz en Compose y persistencia con Room.",
+            "Elige la rama base para un solo módulo o multimodule para separar responsabilidades entre módulos."
+          ],
+          "en": [
+            "Start an app with layered architecture, a Compose interface and Room persistence.",
+            "Choose the base branch for one module or multimodule to split responsibilities across modules."
+          ]
+        },
+        {
+          "repo": "android/compose-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Explora cómo Jetchat gestiona el estado de la interfaz y la entrada de texto en una conversación.",
+            "Abre cada ejemplo por separado en Android Studio y elige según la interacción que quieras implementar."
+          ],
+          "en": [
+            "Explore how Jetchat handles UI state and text input in a conversation.",
+            "Open each sample separately in Android Studio and choose based on the interaction you want to implement."
+          ]
+        },
+        {
+          "repo": "android/adaptive-apps-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Prueba cómo se reorganiza el contenido en varias columnas al cambiar el tamaño de la ventana.",
+            "Abre CanonicalLayouts como proyecto independiente y comprueba el diseño en ventanas estrechas y anchas."
+          ],
+          "en": [
+            "Test how content reflows across columns as the window changes size.",
+            "Open CanonicalLayouts as a standalone project and check the layout in narrow and wide windows."
+          ]
+        },
+        {
+          "repo": "android/kotlin-multiplatform-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Examina cómo Fruitties combina Ktor, Room y ViewModel para descargar, guardar y mostrar datos.",
+            "Usa Fruitties para estudiar DataStore porque los responsables retiraron el ejemplo DiceRoller."
+          ],
+          "en": [
+            "Examine how Fruitties combines Ktor, Room and ViewModel to fetch, store and display data.",
+            "Use Fruitties to study DataStore because the maintainers removed the DiceRoller sample."
+          ]
+        },
+        {
+          "repo": "skydoves/Pokedex",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-28",
+          "archived": false,
+          "es": [
+            "Estudia cómo un catálogo permite consultar datos sin conexión mediante repositorios, Flow y Room.",
+            "La interfaz usa Data Binding, así que adapta la presentación si trabajas con Compose."
+          ],
+          "en": [
+            "Study how a catalog supports offline browsing through repositories, Flow and Room.",
+            "The interface uses Data Binding, so adapt the presentation layer if you use Compose."
+          ]
+        },
+        {
+          "repo": "AntennaPod/AntennaPod",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Explora cómo una aplicación publicada integra la gestión de suscripciones y la reproducción de pódcasts.",
+            "Para seguir el flujo de reproducción, empieza con un episodio descargado y después prueba la transmisión."
+          ],
+          "en": [
+            "Explore how a released app integrates subscription management and podcast playback.",
+            "To trace the playback flow, start with a downloaded episode and then try streaming."
+          ]
+        },
+        {
+          "repo": "FossifyOrg/Gallery",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Examina cómo una galería protege la privacidad al eliminar coordenadas GPS de los metadatos EXIF.",
+            "Prueba la eliminación de metadatos con copias y verifica qué campos conserva cada formato."
+          ],
+          "en": [
+            "Examine how a gallery protects privacy by removing GPS coordinates from EXIF metadata.",
+            "Test metadata removal on copies and verify which fields each format retains."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Motores y frameworks",
+      "en": "Engines and frameworks",
+      "repos": [
+        {
+          "repo": "godotengine/godot",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Crea niveles 2D o 3D con escenas reutilizables y expórtalos a Android.",
+            "Instala las plantillas de exportación que correspondan a tu versión del editor."
+          ],
+          "en": [
+            "Build 2D or 3D levels with reusable scenes and export them to Android.",
+            "Install the export templates that match your editor version."
+          ]
+        },
+        {
+          "repo": "godotengine/godot-demo-projects",
+          "license": "MIT",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Estudia cómo las demos de Godot organizan escenas, controles y colisiones antes de adaptar un juego a Android.",
+            "Elige la rama de tu versión estable porque master sigue el desarrollo del motor."
+          ],
+          "en": [
+            "Study how Godot demos organize scenes, controls and collisions before adapting a game for Android.",
+            "Choose the branch for your stable release because master tracks engine development."
+          ]
+        },
+        {
+          "repo": "libgdx/libgdx",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-12",
+          "archived": false,
+          "es": [
+            "Comparte la lógica de un juego Java entre Android y escritorio para probar cambios rápidamente.",
+            "Aísla los servicios exclusivos de Android en su módulo para mantener la compatibilidad con escritorio."
+          ],
+          "en": [
+            "Share Java game logic between Android and desktop builds to test changes quickly.",
+            "Keep Android services in their platform module to preserve desktop compatibility."
+          ]
+        },
+        {
+          "repo": "libgdx/gdx-liftoff",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Genera un proyecto Gradle de libGDX con módulos para Android y escritorio.",
+            "Comprueba que tienes instalado el JDK 17 o superior para las herramientas actuales de Android."
+          ],
+          "en": [
+            "Generate a libGDX Gradle project with Android and desktop modules.",
+            "Check that you have JDK 17 or later installed for current Android tools."
+          ]
+        },
+        {
+          "repo": "libsdl-org/SDL",
+          "license": "Zlib",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Adapta un juego en C o C++ a Android con audio, eventos táctiles y mandos.",
+            "Usa el proyecto Gradle de Android y configura el NDK para compilar el código nativo."
+          ],
+          "en": [
+            "Port a C or C++ game to Android with audio, touch events and controller support.",
+            "Use the Android Gradle project and configure the NDK to compile native code."
+          ]
+        },
+        {
+          "repo": "defold/defold",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Combina componentes y scripts en Lua para crear juegos 2D para Android y la web.",
+            "Revisa la licencia de Defold antes de comercializar una versión modificada del motor."
+          ],
+          "en": [
+            "Combine components and Lua scripts to build 2D games for Android and the web.",
+            "Review the Defold license before selling a modified version of the engine."
+          ]
+        },
+        {
+          "repo": "bevyengine/bevy",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Organiza un juego en Rust mediante entidades, componentes y sistemas y prueba los ejemplos en Android.",
+            "Configura el SDK, el NDK y el destino de compilación de Rust para la arquitectura del dispositivo."
+          ],
+          "en": [
+            "Structure a Rust game around entities, components and systems and test the examples on Android.",
+            "Configure the SDK, NDK and Rust compilation target for your device architecture."
+          ]
+        },
+        {
+          "repo": "flame-engine/flame",
+          "license": "MIT",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Integra un juego 2D con sprites y colisiones en una aplicación Flutter para Android.",
+            "Consulta la documentación de tu versión porque la rama main puede incluir funciones aún sin publicar."
+          ],
+          "en": [
+            "Embed a 2D game with sprites and collisions in a Flutter app for Android.",
+            "Use the documentation for your release because the main branch may include unreleased features."
+          ]
+        },
+        {
+          "repo": "cocos2d/cocos2d-x",
+          "license": "NOASSERTION",
+          "pushed": "2025-05-09",
+          "archived": false,
+          "es": [
+            "Mantén juegos 2D existentes en C++ que usan escenas y acciones de Cocos2d-x.",
+            "Verifica la compatibilidad del proyecto con las versiones actuales de Gradle y del NDK antes de actualizarlo."
+          ],
+          "en": [
+            "Maintain existing 2D games written in C++ that use Cocos2d-x scenes and actions.",
+            "Check project compatibility with current Gradle and NDK versions before upgrading."
+          ]
+        },
+        {
+          "repo": "android/games-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-30",
+          "archived": false,
+          "es": [
+            "Prueba mandos conectados y estudia cómo ajustar la calidad gráfica según el modo de juego.",
+            "Abre el ejemplo de AGDK que corresponda a tu entorno de Android Studio o Visual Studio."
+          ],
+          "en": [
+            "Test paired controllers and learn how to adjust graphics quality to match the selected game mode.",
+            "Open the AGDK sample that matches your Android Studio or Visual Studio setup."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Interfaz y accesibilidad",
+      "en": "UI and accessibility",
+      "repos": [
+        {
+          "repo": "androidx/androidx",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Adapta una vista de lista y detalle al espacio disponible con Material 3 Adaptive.",
+            "Consulta el módulo adaptive-layout y prueba la selección al redimensionar la ventana."
+          ],
+          "en": [
+            "Adapt a list and detail layout to available space with Material 3 Adaptive.",
+            "Explore the adaptive-layout module and test item selection while resizing the window."
+          ]
+        },
+        {
+          "repo": "kizitonwose/Calendar",
+          "license": "MIT",
+          "pushed": "2026-08-13",
+          "archived": false,
+          "es": [
+            "Crea calendarios semanales o mensuales con celdas personalizadas para mostrar disponibilidad.",
+            "Define cómo seleccionar intervalos que incluyan fechas bloqueadas y cómo comunicárselo al usuario."
+          ],
+          "en": [
+            "Build weekly or monthly calendars with custom day cells that show availability.",
+            "Decide how to handle ranges containing blocked dates and explain that behavior to users."
+          ]
+        },
+        {
+          "repo": "Calvin-LL/Reorderable",
+          "license": "Apache-2.0",
+          "pushed": "2026-04-20",
+          "archived": false,
+          "es": [
+            "Permite reordenar elementos de listas y cuadrículas de Compose mediante arrastre.",
+            "Añade acciones para subir y bajar elementos desde el menú de TalkBack."
+          ],
+          "en": [
+            "Let users drag items to reorder Compose lists and grids.",
+            "Add actions to move items up and down from the TalkBack menu."
+          ]
+        },
+        {
+          "repo": "skydoves/Balloon",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Muestra ayudas contextuales junto a los controles de Compose durante la primera visita.",
+            "La versión 2 usa Compose y requiere adaptar las integraciones anteriores basadas en Views."
+          ],
+          "en": [
+            "Show contextual tips beside Compose controls during a user’s first visit.",
+            "Version 2 uses Compose and requires changes to older integrations built with Views."
+          ]
+        },
+        {
+          "repo": "patrykandpatrick/vico",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-28",
+          "archived": false,
+          "es": [
+            "Presenta tendencias de actividad con gráficos de líneas en paneles de Compose.",
+            "Acompaña el gráfico con un resumen textual de los cambios más importantes."
+          ],
+          "en": [
+            "Show activity trends with line charts in Compose dashboards.",
+            "Include a text summary of the most important changes alongside the chart."
+          ]
+        },
+        {
+          "repo": "airbnb/lottie-android",
+          "license": "Apache-2.0",
+          "pushed": "2026-02-15",
+          "archived": false,
+          "es": [
+            "Reproduce en Android animaciones de After Effects exportadas a JSON con Bodymovin.",
+            "Comprueba los efectos del archivo exportado en Android antes de aprobar la animación."
+          ],
+          "en": [
+            "Play After Effects animations exported to JSON with Bodymovin in Android apps.",
+            "Check the exported effects on Android before signing off on the animation."
+          ]
+        },
+        {
+          "repo": "skydoves/Orbital",
+          "license": "Apache-2.0",
+          "pushed": "2025-10-15",
+          "archived": false,
+          "es": [
+            "Anima los cambios de tamaño y posición de tarjetas al reorganizar una pantalla de Compose.",
+            "Si solo cambia la posición, usa animateMovement para evitar animar también el tamaño."
+          ],
+          "en": [
+            "Animate card size and position changes when rearranging a Compose screen.",
+            "When only the position changes, use animateMovement to avoid animating size as well."
+          ]
+        },
+        {
+          "repo": "valentinilk/compose-shimmer",
+          "license": "Apache-2.0",
+          "pushed": "2026-07-09",
+          "archived": false,
+          "es": [
+            "Aplica un brillo animado a los marcadores de contenido mientras se cargan los datos.",
+            "Si aparecen incompatibilidades, elige una versión compilada con tu versión de Compose."
+          ],
+          "en": [
+            "Apply a shimmer effect to content placeholders while data loads.",
+            "If compatibility issues arise, choose a release built with your version of Compose."
+          ]
+        },
+        {
+          "repo": "chrisbanes/haze",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Desenfoca el contenido que se desplaza detrás de una barra translúcida en Compose.",
+            "En Haze 2, instala solo los módulos necesarios y mantén sus versiones sincronizadas."
+          ],
+          "en": [
+            "Blur content scrolling behind a translucent app bar in Compose.",
+            "With Haze 2, install only the modules you need and keep their versions aligned."
+          ]
+        },
+        {
+          "repo": "SmartToolFactory/Compose-Extended-Gestures",
+          "license": "Apache-2.0",
+          "pushed": "2024-06-18",
+          "archived": false,
+          "es": [
+            "Detecta cuándo se pulsa, se arrastra y se suelta un elemento en Compose.",
+            "Comprueba si consumir eventos táctiles impide desplazar la lista que contiene el elemento."
+          ],
+          "en": [
+            "Detect when users press, drag and release an element in Compose.",
+            "Check whether consuming touch events prevents the surrounding list from scrolling."
+          ]
+        },
+        {
+          "repo": "google/Accessibility-Test-Framework-for-Android",
+          "license": "Apache-2.0",
+          "pushed": "2024-04-03",
+          "archived": false,
+          "es": [
+            "Automatiza comprobaciones de accesibilidad en vistas de Android y nodos de accesibilidad.",
+            "Revisa manualmente si cada descripción explica para qué sirve el control."
+          ],
+          "en": [
+            "Automate accessibility checks on Android views and accessibility nodes.",
+            "Manually check whether each description explains what the control does."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Datos locales",
+      "en": "Local storage",
+      "repos": [
+        {
+          "repo": "android/architecture-components-samples",
+          "license": "Apache-2.0",
+          "pushed": "2024-12-06",
+          "archived": true,
+          "es": [
+            "Estudia cómo conservar registros al cambiar el esquema de Room con PersistenceMigrationsSample.",
+            "Prueba las migraciones desde cada versión de la base de datos que aún admitas."
+          ],
+          "en": [
+            "Study how PersistenceMigrationsSample preserves records when the Room schema changes.",
+            "Test migrations from every database version your app still supports."
+          ]
+        },
+        {
+          "repo": "sqldelight/sqldelight",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Escribe consultas SQL y genera funciones Kotlin con tipos derivados del esquema.",
+            "Elige SQLDelight si el equipo prefiere definir las consultas directamente en archivos SQL."
+          ],
+          "en": [
+            "Write SQL queries and generate Kotlin functions with types derived from the schema.",
+            "Choose SQLDelight if your team prefers defining queries directly in SQL files."
+          ]
+        },
+        {
+          "repo": "requery/sqlite-android",
+          "license": "Apache-2.0",
+          "pushed": "2025-10-14",
+          "archived": false,
+          "es": [
+            "Usa columnas generadas incluso cuando la versión de SQLite del dispositivo carece de esa función.",
+            "Para integrarlo con Room, configura RequerySQLiteOpenHelperFactory al crear la base de datos."
+          ],
+          "en": [
+            "Use generated columns even when the device’s SQLite version lacks that feature.",
+            "For Room integration, configure RequerySQLiteOpenHelperFactory when building the database."
+          ]
+        },
+        {
+          "repo": "sqlcipher/sqlcipher-android",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Cifra la base de datos local de Room para proteger registros sensibles en disco.",
+            "Decide cómo recuperar la clave antes de permitir que los usuarios restauren copias cifradas."
+          ],
+          "en": [
+            "Encrypt the local Room database to protect sensitive records on disk.",
+            "Plan key recovery before allowing users to restore encrypted backups."
+          ]
+        },
+        {
+          "repo": "objectbox/objectbox-java",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-17",
+          "archived": false,
+          "es": [
+            "Guarda objetos y busca elementos similares por sus vectores sin salir del dispositivo.",
+            "Mide cuánto espacio ocupa el índice vectorial con una colección de tamaño realista."
+          ],
+          "en": [
+            "Store objects and find similar items by their vectors entirely on the device.",
+            "Measure the vector index size using a realistically sized collection."
+          ]
+        },
+        {
+          "repo": "Tencent/MMKV",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Guarda ajustes de uso frecuente en archivos mapeados en memoria mediante MMKV.",
+            "Si necesitas compatibilidad con dispositivos de 32 bits, revisa la rama 1.3.x de soporte prolongado."
+          ],
+          "en": [
+            "Store frequently accessed settings in memory-mapped files using MMKV.",
+            "If you need support for 32-bit devices, review the 1.3.x long-term support branch."
+          ]
+        },
+        {
+          "repo": "russhwolf/multiplatform-settings",
+          "license": "Apache-2.0",
+          "pushed": "2025-09-07",
+          "archived": false,
+          "es": [
+            "Comparte la lógica de preferencias entre Android e iOS desde un módulo común de Kotlin.",
+            "En Android, elige entre SharedPreferences para acceso síncrono y DataStore para operaciones asíncronas."
+          ],
+          "en": [
+            "Share preferences logic between Android and iOS from a common Kotlin module.",
+            "On Android, choose SharedPreferences for synchronous access or DataStore for asynchronous operations."
+          ]
+        },
+        {
+          "repo": "android/platform-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Consulta las imágenes locales con MediaStore y gestiona el acceso parcial a la galería.",
+            "Actualiza la lista al volver a la aplicación porque los permisos pueden haber cambiado."
+          ],
+          "en": [
+            "Query local images with MediaStore and handle partial access to the photo library.",
+            "Refresh the list when the app resumes because permissions may have changed."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Red y serialización",
+      "en": "Networking and serialization",
+      "repos": [
+        {
+          "repo": "lysine-dev/okhttp",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Envía solicitudes HTTP y reutiliza conexiones entre llamadas al mismo servidor.",
+            "Cierra el cuerpo de cada respuesta para liberar los recursos de la conexión."
+          ],
+          "en": [
+            "Send HTTP requests and reuse connections across calls to the same server.",
+            "Close each response body to release resources held by the connection."
+          ]
+        },
+        {
+          "repo": "lysine-dev/retrofit",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Define llamadas REST mediante interfaces anotadas y recibe respuestas tipadas en Kotlin o Java.",
+            "Añade un conversor compatible con el formato de respuesta de tu API."
+          ],
+          "en": [
+            "Define REST calls through annotated interfaces and receive typed responses in Kotlin or Java.",
+            "Add a converter that supports the response format of your API."
+          ]
+        },
+        {
+          "repo": "google/volley",
+          "license": "Apache-2.0",
+          "pushed": "2026-08-27",
+          "archived": false,
+          "es": [
+            "Encola solicitudes HTTP pequeñas y cancélalas por etiqueta cuando se cierre la pantalla.",
+            "Volley mantiene las respuestas en memoria, así que evita usarlo para descargas grandes."
+          ],
+          "en": [
+            "Queue small HTTP requests and cancel them by tag when the screen closes.",
+            "Volley holds responses in memory, so avoid using it for large downloads."
+          ]
+        },
+        {
+          "repo": "ktorio/ktor",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Comparte un cliente HTTP basado en corrutinas entre Android y otras plataformas Kotlin.",
+            "Elige un motor compatible con cada plataforma y comprueba si admite las funciones que necesitas."
+          ],
+          "en": [
+            "Share a coroutine-based HTTP client across Android and other Kotlin platforms.",
+            "Choose a compatible engine for each platform and check whether it supports the features you need."
+          ]
+        },
+        {
+          "repo": "apollographql/apollo-kotlin",
+          "license": "MIT",
+          "pushed": "2026-12-08",
+          "archived": false,
+          "es": [
+            "Genera modelos Kotlin para los campos que seleccionas en cada consulta GraphQL.",
+            "Actualiza el esquema local antes de compilar consultas que usen campos nuevos."
+          ],
+          "en": [
+            "Generate Kotlin models for the fields you select in each GraphQL query.",
+            "Update the local schema before compiling queries that use new fields."
+          ]
+        },
+        {
+          "repo": "square/moshi",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-14",
+          "archived": false,
+          "es": [
+            "Convierte respuestas JSON en objetos Kotlin y personaliza el tratamiento de tipos mediante adaptadores.",
+            "Para clases Kotlin, configura la generación de adaptadores o añade el adaptador de reflexión."
+          ],
+          "en": [
+            "Convert JSON responses into Kotlin objects and customize type handling with adapters.",
+            "For Kotlin classes, configure adapter generation or add the reflection adapter."
+          ]
+        },
+        {
+          "repo": "Kotlin/kotlinx.serialization",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Serializa modelos Kotlin compartidos en JSON sin recurrir a la reflexión.",
+            "Usa la misma versión de Kotlin y del complemento de compilación para serialización."
+          ],
+          "en": [
+            "Serialize shared Kotlin models to JSON without relying on reflection.",
+            "Use matching versions of Kotlin and the serialization compiler plugin."
+          ]
+        },
+        {
+          "repo": "protocolbuffers/protobuf",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Define mensajes binarios mediante esquemas compartidos entre Android y servicios escritos en otros lenguajes.",
+            "Reserva los números de los campos eliminados para evitar que se reutilicen accidentalmente."
+          ],
+          "en": [
+            "Define binary messages using schemas shared between Android and services written in other languages.",
+            "Reserve deleted field numbers to prevent accidental reuse in future messages."
+          ]
+        },
+        {
+          "repo": "square/wire",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Genera modelos Kotlin o Java a partir de esquemas de Protocol Buffers.",
+            "Limita la generación a los tipos que usa la aplicación si compartes esquemas grandes."
+          ],
+          "en": [
+            "Generate Kotlin or Java models from Protocol Buffers schemas.",
+            "Limit generation to the types your app uses when sharing large schemas."
+          ]
+        },
+        {
+          "repo": "grpc/grpc-java",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Invoca servicios gRPC desde Android mediante clientes Java generados a partir de archivos proto.",
+            "En Android, elige el transporte OkHttp y la variante ligera de Protobuf."
+          ],
+          "en": [
+            "Call gRPC services from Android using Java clients generated from proto files.",
+            "On Android, choose the OkHttp transport and the lightweight Protobuf runtime."
+          ]
+        },
+        {
+          "repo": "grpc/grpc-kotlin",
+          "license": "Apache-2.0",
+          "pushed": "2025-12-19",
+          "archived": false,
+          "es": [
+            "Consume llamadas gRPC con funciones de suspensión y recibe secuencias de mensajes mediante Flow.",
+            "Configura también la generación de mensajes Java que utiliza el cliente Kotlin."
+          ],
+          "en": [
+            "Make gRPC calls with suspend functions and receive message streams through Flow.",
+            "Also configure generation of the Java message classes used by the Kotlin client."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Gráficos y física",
+      "en": "Graphics and physics",
+      "repos": [
+        {
+          "repo": "KhronosGroup/Vulkan-Samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-14",
+          "archived": false,
+          "es": [
+            "Compara cómo cambia la latencia al variar el número de imágenes de la cadena de presentación en Android.",
+            "Consulta los límites de la superficie antes de elegir cuántas imágenes solicitar."
+          ],
+          "en": [
+            "Compare latency as you vary the number of swapchain images on Android.",
+            "Check the surface limits before choosing how many images to request."
+          ]
+        },
+        {
+          "repo": "SaschaWillems/Vulkan",
+          "license": "MIT",
+          "pushed": "2026-11-26",
+          "archived": false,
+          "es": [
+            "Estudia cómo dibujar cientos de objetos repetidos mediante instancias en Vulkan con C++.",
+            "Comprueba las extensiones que exige cada ejemplo antes de probarlo en móviles de gama baja."
+          ],
+          "en": [
+            "Study how to draw hundreds of repeated objects using Vulkan instancing in C++.",
+            "Check which extensions each sample requires before testing it on low-end phones."
+          ]
+        },
+        {
+          "repo": "GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator",
+          "license": "MIT",
+          "pushed": "2026-10-26",
+          "archived": false,
+          "es": [
+            "Agrupa búferes y texturas en bloques de memoria para reducir las asignaciones directas en Vulkan.",
+            "La interfaz admite C, pero debes compilar la implementación en C++ con el NDK."
+          ],
+          "en": [
+            "Group buffers and textures into memory blocks to reduce direct Vulkan allocations.",
+            "The API supports C, but you must compile the implementation as C++ with the NDK."
+          ]
+        },
+        {
+          "repo": "zeux/volk",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Carga funciones de Vulkan en tiempo de ejecución para detectar su disponibilidad al iniciar el juego.",
+            "Prepara una ruta de renderizado alternativa si falla la inicialización del cargador en Android."
+          ],
+          "en": [
+            "Load Vulkan functions at runtime to check availability when the game starts.",
+            "Prepare a fallback rendering path if loader initialization fails on Android."
+          ]
+        },
+        {
+          "repo": "KhronosGroup/KTX-Software",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Convierte texturas a KTX2 con Basis Universal para distribuir los mismos recursos en distintas GPU móviles.",
+            "Elige un formato de destino compatible con la GPU y mide el tiempo de transcodificación."
+          ],
+          "en": [
+            "Convert textures to KTX2 with Basis Universal to ship the same assets across mobile GPUs.",
+            "Choose a target format supported by the GPU and measure transcoding time."
+          ]
+        },
+        {
+          "repo": "google/agi",
+          "license": "Apache-2.0",
+          "pushed": "2026-04-13",
+          "archived": false,
+          "es": [
+            "Inspecciona las llamadas de dibujo y los recursos de un fotograma Vulkan capturado en Android.",
+            "Verifica la compatibilidad del dispositivo y del controlador antes de planificar mediciones con contadores de GPU."
+          ],
+          "en": [
+            "Inspect draw calls and resources from a Vulkan frame captured on Android.",
+            "Check device and driver support before planning measurements with GPU counters."
+          ]
+        },
+        {
+          "repo": "g-truc/glm",
+          "license": "NOASSERTION",
+          "pushed": "2026-04-07",
+          "archived": false,
+          "es": [
+            "Calcula matrices de cámara y proyección en C++ con operaciones similares a las de GLSL.",
+            "Para Vulkan, activa GLM_FORCE_DEPTH_ZERO_TO_ONE antes de incluir GLM si usas la proyección predeterminada."
+          ],
+          "en": [
+            "Compute camera and projection matrices in C++ using operations similar to GLSL.",
+            "For Vulkan, enable GLM_FORCE_DEPTH_ZERO_TO_ONE before including GLM when using the default projection function."
+          ]
+        },
+        {
+          "repo": "recp/cglm",
+          "license": "MIT",
+          "pushed": "2026-10-26",
+          "archived": false,
+          "es": [
+            "Calcula rotaciones con cuaterniones y transforma vectores en código nativo escrito en C.",
+            "Respeta la alineación de matrices y vectores al usar las funciones SIMD."
+          ],
+          "en": [
+            "Compute quaternion rotations and transform vectors in native C code.",
+            "Observe matrix and vector alignment requirements when using SIMD functions."
+          ]
+        },
+        {
+          "repo": "jrouwe/JoltPhysics",
+          "license": "MIT",
+          "pushed": "2026-12-16",
+          "archived": false,
+          "es": [
+            "Simula vehículos y cuerpos rígidos en escenarios 3D con detección de colisiones en paralelo.",
+            "Configura C++17 en el NDK y mide el coste de los hilos en móviles modestos."
+          ],
+          "en": [
+            "Simulate vehicles and rigid bodies in 3D scenes with parallel collision detection.",
+            "Configure C++17 in the NDK and measure thread overhead on lower-end phones."
+          ]
+        },
+        {
+          "repo": "erincatto/box2d",
+          "license": "MIT",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Simula saltos, plataformas móviles y contactos entre cuerpos en juegos de desplazamiento lateral.",
+            "Define una conversión entre metros y píxeles para mantener escalas físicas adecuadas."
+          ],
+          "en": [
+            "Simulate jumps, moving platforms and contacts between bodies in side-scrolling games.",
+            "Define a conversion between meters and pixels to keep physical dimensions within suitable ranges."
+          ]
+        },
+        {
+          "repo": "bulletphysics/bullet3",
+          "license": "NOASSERTION",
+          "pushed": "2026-10-09",
+          "archived": false,
+          "es": [
+            "Combina cuerpos rígidos y deformables para simular objetos que chocan con una tela en 3D.",
+            "Ajusta la densidad de la malla de tela según el rendimiento del móvil objetivo."
+          ],
+          "en": [
+            "Combine rigid and soft bodies to simulate objects colliding with cloth in 3D.",
+            "Adjust cloth mesh density based on performance on the target phone."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Audio, imagen y vídeo",
+      "en": "Audio, images and video",
+      "repos": [
+        {
+          "repo": "google/oboe",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Genera sonido de baja latencia al tocar las teclas de un piano virtual.",
+            "La biblioteca está escrita en C++ y requiere integrar el NDK de Android."
+          ],
+          "en": [
+            "Generate low-latency audio when users tap the keys of a virtual piano.",
+            "The library is written in C++ and requires Android NDK integration."
+          ]
+        },
+        {
+          "repo": "JorenSix/TarsosDSP",
+          "license": "GPL-3.0",
+          "pushed": "2026-06-18",
+          "archived": false,
+          "es": [
+            "Detecta la frecuencia fundamental de una cuerda de guitarra con el algoritmo YIN para crear un afinador.",
+            "Revisa las obligaciones de la licencia GPLv3 antes de distribuir la aplicación."
+          ],
+          "en": [
+            "Detect a guitar string’s fundamental frequency with the YIN algorithm to build a tuner.",
+            "Review the GPLv3 license obligations before distributing your app."
+          ]
+        },
+        {
+          "repo": "massoudss/waveformSeekBar",
+          "license": "NOASSERTION",
+          "pushed": "2024-01-16",
+          "archived": false,
+          "es": [
+            "Permite avanzar por una nota de voz arrastrando el dedo sobre su forma de onda.",
+            "Proporciona las amplitudes directamente o añade la biblioteca Amplitude para extraerlas de archivos."
+          ],
+          "en": [
+            "Let users seek through a voice message by dragging across its waveform.",
+            "Supply amplitude samples directly or add the Amplitude library to extract them from files."
+          ]
+        },
+        {
+          "repo": "coil-kt/coil",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Carga portadas de álbumes desde direcciones web con AsyncImage en Jetpack Compose.",
+            "En Coil 3, añade un módulo de red como coil-network-okhttp para descargar imágenes."
+          ],
+          "en": [
+            "Load album covers from web URLs with AsyncImage in Jetpack Compose.",
+            "In Coil 3, add a networking module such as coil-network-okhttp to download images."
+          ]
+        },
+        {
+          "repo": "bumptech/glide",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Muestra miniaturas de vídeos y GIF animados en una galería con desplazamiento rápido.",
+            "Si ya utilizas OkHttp, añade su integración para que Glide reutilice tu cliente."
+          ],
+          "en": [
+            "Display video thumbnails and animated GIFs in a fast-scrolling gallery.",
+            "If you already use OkHttp, add its integration so Glide can reuse your client."
+          ]
+        },
+        {
+          "repo": "meta/fresco",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Muestra imágenes locales y remotas junto con animaciones WebP en una conversación.",
+            "Comprueba que tu aplicación admita como mínimo el nivel 23 de la API de Android."
+          ],
+          "en": [
+            "Display local and remote images alongside animated WebP files in a chat.",
+            "Check that your app targets a minimum Android API level of 23."
+          ]
+        },
+        {
+          "repo": "panpf/sketch",
+          "license": "Apache-2.0",
+          "pushed": "2026-10-29",
+          "archived": false,
+          "es": [
+            "Carga fotos respetando su orientación EXIF y pausa las descargas al desplazarte por la galería.",
+            "Elige el módulo de interfaz según uses Compose Multiplatform o vistas de Android."
+          ],
+          "en": [
+            "Load photos using their EXIF orientation and pause downloads while scrolling through the gallery.",
+            "Choose the UI module according to whether you use Compose Multiplatform or Android Views."
+          ]
+        },
+        {
+          "repo": "davemorrissey/subsampling-scale-image-view",
+          "license": "Apache-2.0",
+          "pushed": "2024-04-22",
+          "archived": false,
+          "es": [
+            "Permite ampliar planos de gran tamaño cargando solo las regiones visibles de la imagen.",
+            "En proyectos con AndroidX, utiliza el artefacto específico cuyo nombre termina en -androidx."
+          ],
+          "en": [
+            "Let users zoom into large floor plans by loading only visible image regions.",
+            "For AndroidX projects, use the dedicated artifact whose name ends in -androidx."
+          ]
+        },
+        {
+          "repo": "androidx/media",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Reproduce episodios de audio y vídeo con ExoPlayer y ofrece controles desde la pantalla de bloqueo.",
+            "Añade media3-session para los controles externos y usa la misma versión en todos los módulos."
+          ],
+          "en": [
+            "Play audio and video episodes with ExoPlayer and provide lock screen controls.",
+            "Add media3-session for external controls and use the same version across all modules."
+          ]
+        },
+        {
+          "repo": "PierfrancescoSoffritti/android-youtube-player",
+          "license": "MIT",
+          "pushed": "2026-11-13",
+          "archived": false,
+          "es": [
+            "Integra vídeos de YouTube en las lecciones de una aplicación educativa para Android.",
+            "El reproductor utiliza la API IFrame de YouTube dentro de un WebView y requiere conexión."
+          ],
+          "en": [
+            "Embed YouTube videos in the lessons of an Android learning app.",
+            "The player uses YouTube’s IFrame API inside a WebView and requires an internet connection."
+          ]
+        },
+        {
+          "repo": "CarGuo/GSYVideoPlayer",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-16",
+          "archived": false,
+          "es": [
+            "Reproduce vídeos consecutivos en una lista y ajusta la pantalla al girar el dispositivo.",
+            "El motor elegido determina la implementación de caché y Media3 utiliza SimpleCache."
+          ],
+          "en": [
+            "Play consecutive videos in a list and adjust the display when the device rotates.",
+            "The selected playback engine determines the caching implementation and Media3 uses SimpleCache."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Pruebas",
+      "en": "Testing",
+      "repos": [
+        {
+          "repo": "android/testing-samples",
+          "license": "Apache-2.0",
+          "pushed": "2025-07-18",
+          "archived": false,
+          "es": [
+            "Aprende a comprobar listas y fragmentos con ejemplos ejecutables de Espresso.",
+            "Elige el ejemplo que corresponda al componente que quieras probar."
+          ],
+          "en": [
+            "Learn how to test lists and fragments with runnable Espresso examples.",
+            "Choose the sample that matches the component you want to test."
+          ]
+        },
+        {
+          "repo": "android/android-test",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Ejecuta pruebas instrumentadas con AndroidJUnitRunner y comprueba interacciones de usuario con Espresso.",
+            "Reserva un emulador o dispositivo para ejecutar las pruebas instrumentadas."
+          ],
+          "en": [
+            "Run instrumented tests with AndroidJUnitRunner and verify user interactions with Espresso.",
+            "Set aside an emulator or device to run instrumented tests."
+          ]
+        },
+        {
+          "repo": "robolectric/robolectric",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Prueba componentes de Android en una JVM local sin iniciar un emulador.",
+            "Comprueba en dispositivos reales los comportamientos que dependan del hardware."
+          ],
+          "en": [
+            "Test Android components on a local JVM without starting an emulator.",
+            "Verify behavior that depends on hardware using physical devices."
+          ]
+        },
+        {
+          "repo": "mockk/mockk",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Simula dependencias de Kotlin y verifica las llamadas a funciones suspendidas.",
+            "Usa mockk-android para pruebas instrumentadas y mockk-jvm para pruebas locales."
+          ],
+          "en": [
+            "Mock Kotlin dependencies and verify calls to suspending functions.",
+            "Use mockk-android for instrumented tests and mockk-jvm for local tests."
+          ]
+        },
+        {
+          "repo": "cashapp/turbine",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Comprueba el orden de los valores que emite un Flow de Kotlin y detecta errores.",
+            "Si el flujo nunca termina, cancela la recopilación tras comprobar los valores esperados."
+          ],
+          "en": [
+            "Check the order of values emitted by a Kotlin Flow and detect errors.",
+            "If the flow never completes, cancel collection after checking the expected values."
+          ]
+        },
+        {
+          "repo": "cashapp/paparazzi",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Genera capturas de vistas y componentes de Compose sin iniciar un emulador.",
+            "Fija el tema y la configuración del dispositivo para obtener comparaciones reproducibles."
+          ],
+          "en": [
+            "Render screenshots of Views and Compose components without starting an emulator.",
+            "Fix the theme and device configuration to keep comparisons reproducible."
+          ]
+        },
+        {
+          "repo": "takahirom/roborazzi",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Captura estados de la interfaz durante pruebas de integración con Robolectric y compara las imágenes.",
+            "Activa los gráficos nativos de Robolectric para capturar pantallas de Android en la JVM."
+          ],
+          "en": [
+            "Capture UI states during Robolectric integration tests and compare the images.",
+            "Enable Robolectric native graphics to capture Android screens on the JVM."
+          ]
+        },
+        {
+          "repo": "pedrovgs/Shot",
+          "license": "Apache-2.0",
+          "pushed": "2026-01-16",
+          "archived": false,
+          "es": [
+            "Compara capturas de pruebas instrumentadas con imágenes de referencia mediante tareas de Gradle.",
+            "Usa la misma densidad de pantalla al generar y verificar las referencias."
+          ],
+          "en": [
+            "Compare screenshots from instrumented tests against reference images using Gradle tasks.",
+            "Use the same screen density when recording and verifying reference images."
+          ]
+        },
+        {
+          "repo": "KasperskyLab/Kaspresso",
+          "license": "Apache-2.0",
+          "pushed": "2026-10-13",
+          "archived": false,
+          "es": [
+            "Combina Espresso y UI Automator para probar pantallas de la aplicación y diálogos del sistema.",
+            "Limita los reintentos para que las demoras de la interfaz sigan siendo visibles."
+          ],
+          "en": [
+            "Combine Espresso and UI Automator to test app screens and system dialogs.",
+            "Limit retries so that delays in the user interface remain visible."
+          ]
+        },
+        {
+          "repo": "mobile-dev-inc/Maestro",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Describe en YAML un recorrido de inicio de sesión y ejecútalo en Android.",
+            "Prefiere identificadores estables si el texto de los botones cambia según el idioma."
+          ],
+          "en": [
+            "Describe a sign-in flow in YAML and run it on Android.",
+            "Prefer stable identifiers when button labels change across languages."
+          ]
+        },
+        {
+          "repo": "appium/appium-uiautomator2-driver",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Automatiza aplicaciones nativas e híbridas de Android desde clientes de Appium con UI Automator.",
+            "Comprueba qué versión del controlador admite tu servidor de Appium antes de actualizar."
+          ],
+          "en": [
+            "Automate native and hybrid Android apps from Appium clients using UI Automator.",
+            "Check which driver version your Appium server supports before upgrading."
+          ]
+        },
+        {
+          "repo": "google/android-emulator-container-scripts",
+          "license": "Apache-2.0",
+          "pushed": "2026-10-06",
+          "archived": false,
+          "es": [
+            "Prepara contenedores Docker con emuladores de Android para ejecutar pruebas en integración continua.",
+            "Comprueba que el servidor Linux permita acceder a KVM desde el contenedor."
+          ],
+          "en": [
+            "Prepare Docker containers with Android emulators to run tests in continuous integration.",
+            "Check that the Linux host allows access to KVM from inside the container."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Gradle y análisis estático",
+      "en": "Gradle and static analysis",
+      "repos": [
+        {
+          "repo": "detekt/detekt",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Detecta funciones demasiado complejas y otros problemas de mantenimiento en código Kotlin.",
+            "Usa una línea base para detectar problemas nuevos mientras corriges los existentes."
+          ],
+          "en": [
+            "Detect overly complex functions and other maintainability issues in Kotlin code.",
+            "Use a baseline to catch new issues while fixing existing ones."
+          ]
+        },
+        {
+          "repo": "ktlint/ktlint",
+          "license": "MIT",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Comprueba el estilo de los archivos Kotlin y corrige automáticamente errores de formato.",
+            "Comparte las preferencias en .editorconfig para que el equipo use las mismas reglas."
+          ],
+          "en": [
+            "Check Kotlin files for style violations and automatically fix formatting errors.",
+            "Share preferences in .editorconfig so the whole team uses the same rules."
+          ]
+        },
+        {
+          "repo": "JLLeitschuh/ktlint-gradle",
+          "license": "MIT",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Ejecuta las comprobaciones y el formateo de ktlint desde tareas de Gradle.",
+            "Excluye los archivos generados para evitar que el formateador modifique código que se regenerará."
+          ],
+          "en": [
+            "Run ktlint checks and formatting directly from Gradle tasks.",
+            "Exclude generated files so the formatter skips code that will be regenerated."
+          ]
+        },
+        {
+          "repo": "diffplug/spotless",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Aplica formatos coherentes a archivos Java, Kotlin y scripts de Gradle.",
+            "Limita el formateo a archivos modificados desde una referencia de Git para facilitar la revisión."
+          ],
+          "en": [
+            "Apply consistent formatting to Java files, Kotlin files and Gradle scripts.",
+            "Limit formatting to files changed since a Git reference to simplify review."
+          ]
+        },
+        {
+          "repo": "mrmans0n/compose-rules",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Comprueba convenciones de nombres y el uso de modificadores en funciones de Jetpack Compose.",
+            "Elige la integración con detekt o ktlint para evitar avisos duplicados."
+          ],
+          "en": [
+            "Check naming conventions and modifier usage in Jetpack Compose functions.",
+            "Choose either the detekt or ktlint integration to avoid duplicate warnings."
+          ]
+        },
+        {
+          "repo": "slackhq/compose-lints",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Detecta problemas de diseño en las API de Compose mediante Android Lint.",
+            "Revisa qué reglas coinciden con las convenciones del equipo antes de tratar los avisos como errores."
+          ],
+          "en": [
+            "Detect design issues in Compose APIs through Android Lint.",
+            "Check which rules match team conventions before treating warnings as errors."
+          ]
+        },
+        {
+          "repo": "ben-manes/gradle-versions-plugin",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-21",
+          "archived": false,
+          "es": [
+            "Consulta qué dependencias y complementos de Gradle tienen versiones más recientes.",
+            "Configura filtros de versiones si quieres excluir las versiones preliminares del informe."
+          ],
+          "en": [
+            "Find out which dependencies and Gradle plugins have newer versions available.",
+            "Configure version filters to exclude prereleases from the report."
+          ]
+        },
+        {
+          "repo": "autonomousapps/dependency-analysis-gradle-plugin",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Identifica dependencias sin usar y sugiere cuándo cambiar de api a implementation.",
+            "Comprueba los usos por reflexión antes de eliminar una dependencia que parece innecesaria."
+          ],
+          "en": [
+            "Identify unused dependencies and see when to switch from api to implementation.",
+            "Check for reflective usage before removing a dependency that appears unnecessary."
+          ]
+        },
+        {
+          "repo": "dropbox/dependency-guard",
+          "license": "Apache-2.0",
+          "pushed": "2026-06-26",
+          "archived": false,
+          "es": [
+            "Compara las dependencias resueltas de cada variante con una lista de referencia.",
+            "Revisa las dependencias transitivas nuevas antes de actualizar la lista de referencia."
+          ],
+          "en": [
+            "Compare each variant’s resolved dependencies against a baseline list.",
+            "Review new transitive dependencies before updating the baseline list."
+          ]
+        },
+        {
+          "repo": "slackhq/keeper",
+          "license": "Apache-2.0",
+          "pushed": "2026-06-02",
+          "archived": false,
+          "es": [
+            "Genera reglas de conservación para R8 a partir de las referencias de androidTest.",
+            "Úsalo cuando las pruebas instrumentadas necesiten acceder a código que R8 podría eliminar."
+          ],
+          "en": [
+            "Generate R8 keep rules from references in androidTest sources.",
+            "Use it when instrumented tests need access to code R8 might remove."
+          ]
+        },
+        {
+          "repo": "runningcode/gradle-doctor",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Detecta problemas de configuración de Gradle como la falta de JAVA_HOME.",
+            "Decide qué problemas del entorno deben detener la compilación y cuáles solo requieren un aviso."
+          ],
+          "en": [
+            "Detect Gradle configuration problems such as a missing JAVA_HOME environment variable.",
+            "Decide which environment issues should stop the build and which warrant only a warning."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Integración continua y distribución",
+      "en": "CI and distribution",
+      "repos": [
+        {
+          "repo": "actions/setup-java",
+          "license": "MIT",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Instala el JDK que necesita Gradle para compilar la aplicación Android en GitHub Actions.",
+            "Elige una versión compatible con Gradle y con el complemento de Android."
+          ],
+          "en": [
+            "Install the JDK Gradle needs to build the Android app in GitHub Actions.",
+            "Choose a version compatible with both Gradle and the Android Gradle Plugin."
+          ]
+        },
+        {
+          "repo": "android-actions/setup-android",
+          "license": "MIT",
+          "pushed": "2026-12-05",
+          "archived": false,
+          "es": [
+            "Prepara el SDK de Android y añade adb y sdkmanager a la ruta de ejecución.",
+            "Comprueba si el equipo autoriza la aceptación automática de las licencias del SDK."
+          ],
+          "en": [
+            "Set up the Android SDK and add adb and sdkmanager to the executable search path.",
+            "Check whether your team allows automatic acceptance of SDK licenses."
+          ]
+        },
+        {
+          "repo": "gradle/actions",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Reutiliza la caché de Gradle entre compilaciones de Android en GitHub Actions.",
+            "Desactiva la caché de Gradle en setup-java si ya la gestiona setup-gradle."
+          ],
+          "en": [
+            "Reuse the Gradle cache across Android builds in GitHub Actions.",
+            "Disable Gradle caching in setup-java if setup-gradle already manages it."
+          ]
+        },
+        {
+          "repo": "ReactiveCircus/android-emulator-runner",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-16",
+          "archived": false,
+          "es": [
+            "Ejecuta pruebas instrumentadas en emuladores con distintas versiones de Android mediante una matriz de GitHub Actions.",
+            "En Linux, comprueba el acceso a KVM para acelerar el emulador."
+          ],
+          "en": [
+            "Run instrumentation tests on emulators across Android versions using a GitHub Actions matrix.",
+            "On Linux, check KVM access to enable emulator hardware acceleration."
+          ]
+        },
+        {
+          "repo": "google/bundletool",
+          "license": "Apache-2.0",
+          "pushed": "2025-12-15",
+          "archived": false,
+          "es": [
+            "Genera APK a partir de un Android App Bundle para probar la instalación localmente.",
+            "Usa la configuración del dispositivo para reproducir qué APK recibiría desde Google Play."
+          ],
+          "en": [
+            "Generate APKs from an Android App Bundle to test installation locally.",
+            "Use the device configuration to reproduce which APKs Google Play would deliver."
+          ]
+        },
+        {
+          "repo": "r0adkll/sign-android-release",
+          "license": "MIT",
+          "pushed": "2026-05-20",
+          "archived": false,
+          "es": [
+            "Firma archivos APK o AAB desde GitHub Actions antes de distribuirlos.",
+            "Guarda la clave y las contraseñas como secretos porque Base64 no cifra los datos."
+          ],
+          "en": [
+            "Sign APK or AAB files in GitHub Actions before distribution.",
+            "Store the key and passwords as secrets because Base64 provides no encryption."
+          ]
+        },
+        {
+          "repo": "actions/upload-artifact",
+          "license": "MIT",
+          "pushed": "2026-10-07",
+          "archived": false,
+          "es": [
+            "Conserva APK e informes de pruebas para descargarlos desde la ejecución de GitHub Actions.",
+            "Incluye la variante en cada nombre para evitar conflictos entre compilaciones paralelas."
+          ],
+          "en": [
+            "Save APKs and test reports for download from the GitHub Actions run.",
+            "Include the variant in each artifact name to prevent conflicts between parallel builds."
+          ]
+        },
+        {
+          "repo": "wzieba/Firebase-Distribution-Github-Action",
+          "license": "MIT",
+          "pushed": "2025-03-28",
+          "archived": false,
+          "es": [
+            "Distribuye compilaciones de Android a grupos de prueba mediante Firebase App Distribution.",
+            "Usa credenciales de una cuenta de servicio porque Firebase ha desaconsejado el token de acceso heredado."
+          ],
+          "en": [
+            "Distribute Android builds to tester groups through Firebase App Distribution.",
+            "Use service account credentials because Firebase has deprecated the legacy access token."
+          ]
+        },
+        {
+          "repo": "r0adkll/upload-google-play",
+          "license": "MIT",
+          "pushed": "2026-12-16",
+          "archived": false,
+          "es": [
+            "Sube un AAB firmado al canal de pruebas internas de Google Play desde GitHub Actions.",
+            "Comprueba que la cuenta de servicio tenga permiso para publicar en el canal elegido."
+          ],
+          "en": [
+            "Upload a signed AAB to the Google Play internal testing track from GitHub Actions.",
+            "Verify that the service account can publish to the selected track."
+          ]
+        },
+        {
+          "repo": "Triple-T/gradle-play-publisher",
+          "license": "MIT",
+          "pushed": "2026-11-12",
+          "archived": false,
+          "es": [
+            "Publica fichas de Google Play y promueve versiones entre canales mediante tareas de Gradle.",
+            "El proyecto está en mantenimiento y acepta contribuciones, pero ignora los informes de errores."
+          ],
+          "en": [
+            "Publish Google Play listings and promote releases between tracks using Gradle tasks.",
+            "The project is in maintenance mode and accepts pull requests but ignores issue reports."
+          ]
+        },
+        {
+          "repo": "fastlane/fastlane",
+          "license": "MIT",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Automatiza la captura de pantallas y la publicación de versiones de Android en Google Play.",
+            "Fija las versiones de las dependencias de Ruby con Bundler para reproducir el entorno de publicación."
+          ],
+          "en": [
+            "Automate screenshot capture and Android releases on Google Play.",
+            "Pin Ruby dependency versions with Bundler to reproduce the release environment."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Rendimiento y diagnóstico",
+      "en": "Performance and diagnostics",
+      "repos": [
+        {
+          "repo": "android/performance-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Mide el arranque y la fluidez del desplazamiento en listas con los ejemplos de Macrobenchmark.",
+            "Adapta los recorridos a tu aplicación y compara versiones en el mismo dispositivo físico."
+          ],
+          "en": [
+            "Measure startup and list scrolling performance with the Macrobenchmark samples.",
+            "Adapt the journeys to your app and compare versions on the same physical device."
+          ]
+        },
+        {
+          "repo": "google/perfetto",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Consulta trazas del sistema con SQL para identificar qué hilos ocupan la CPU durante el arranque.",
+            "Activa los eventos del planificador antes de grabar para distinguir esperas de tiempo de ejecución."
+          ],
+          "en": [
+            "Query system traces with SQL to identify which threads occupy the CPU during startup.",
+            "Enable scheduler events before recording to distinguish wait time from execution time."
+          ]
+        },
+        {
+          "repo": "square/leakcanary",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Identifica qué referencias mantienen en memoria una actividad después de destruirla.",
+            "Reserva el análisis para compilaciones de depuración porque los volcados de memoria pueden pausar la aplicación."
+          ],
+          "en": [
+            "Identify which references keep an activity in memory after destruction.",
+            "Keep analysis in debug builds because heap dumps can pause the app."
+          ]
+        },
+        {
+          "repo": "square/curtains",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-08",
+          "archived": false,
+          "es": [
+            "Registra eventos táctiles en actividades y diálogos para investigar interacciones que parecen perderse.",
+            "Evita tareas costosas en los interceptores para que la medición no retrase los eventos táctiles."
+          ],
+          "en": [
+            "Log touch events across activities and dialogs to investigate apparently missed interactions.",
+            "Avoid expensive work inside interceptors so measurement does not delay touch events."
+          ]
+        },
+        {
+          "repo": "square/papa",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Recoge eventos de arranque con PapaEventListener para medir el rendimiento en producción.",
+            "Square advierte que la API puede cambiar en cualquier momento."
+          ],
+          "en": [
+            "Collect app launch events with PapaEventListener to measure performance in production.",
+            "Square warns that the API may change at any time."
+          ]
+        },
+        {
+          "repo": "ChuckerTeam/chucker",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Inspecciona solicitudes y respuestas de OkHttp directamente en el dispositivo durante la depuración.",
+            "Usa la variante inactiva en producción y oculta las cabeceras de autorización durante las pruebas."
+          ],
+          "en": [
+            "Inspect OkHttp requests and responses directly on the device while debugging.",
+            "Use the no-op variant in production and redact authorization headers during testing."
+          ]
+        },
+        {
+          "repo": "JakeWharton/timber",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Envía mensajes a Logcat durante el desarrollo y dirige errores a otro destino en producción.",
+            "Instala un Tree al iniciar la aplicación para que los mensajes lleguen a su destino."
+          ],
+          "en": [
+            "Send messages to Logcat during development and route errors elsewhere in production.",
+            "Install a Tree at app startup so messages reach their destination."
+          ]
+        },
+        {
+          "repo": "open-telemetry/opentelemetry-android",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Instrumenta automáticamente la aplicación para observar el rendimiento durante sesiones de usuarios reales.",
+            "Configura un exportador y el destino de la telemetría antes de verificar la recepción de datos."
+          ],
+          "en": [
+            "Automatically instrument the app to monitor performance during real user sessions.",
+            "Configure an exporter and telemetry destination before checking that data arrives."
+          ]
+        },
+        {
+          "repo": "DataDog/dd-sdk-android",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Reenvía registros de Timber a Datadog para investigar errores en Android y Android TV.",
+            "Filtra los mensajes de depuración antes de enviarlos para controlar el volumen de datos."
+          ],
+          "en": [
+            "Forward Timber logs to Datadog to investigate errors on Android and Android TV.",
+            "Filter debug messages before sending them to control data volume."
+          ]
+        },
+        {
+          "repo": "getsentry/sentry-java",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Relaciona excepciones de Android con trazas de rendimiento en Sentry para investigar operaciones lentas.",
+            "Sube los archivos de correspondencias de R8 de cada versión para interpretar las trazas ofuscadas."
+          ],
+          "en": [
+            "Correlate Android exceptions with performance traces in Sentry to investigate slow operations.",
+            "Upload R8 mapping files for each release to interpret obfuscated stack traces."
+          ]
+        },
+        {
+          "repo": "bugsnag/bugsnag-android",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Reconstruye los pasos previos a un cierre inesperado mediante los eventos registrados por BugSnag.",
+            "Revisa qué datos personales contienen los eventos antes de adjuntarlos a los informes."
+          ],
+          "en": [
+            "Reconstruct the steps leading up to a crash using events recorded by BugSnag.",
+            "Review events for personal data before attaching them to reports."
+          ]
+        },
+        {
+          "repo": "ACRA/acra",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Personaliza los informes de fallos de Android y envíalos a un servidor propio por HTTP.",
+            "Si alojas el receptor, debes gestionar el almacenamiento y la consulta de los informes."
+          ],
+          "en": [
+            "Customize Android crash reports and send them to your own server over HTTP.",
+            "If you host the receiver, you must manage report storage and retrieval."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Servicios de juego y pagos",
+      "en": "Game services and billing",
+      "repos": [
+        {
+          "repo": "playgameservices/android-basic-samples",
+          "license": "Apache-2.0",
+          "pushed": "2021-10-05",
+          "archived": true,
+          "es": [
+            "Explora cómo guardar partidas con Snapshots y publicar puntuaciones desde un juego Android.",
+            "Para probar TypeANumber, crea los logros y las clasificaciones y configura sus identificadores."
+          ],
+          "en": [
+            "Explore how to save games with Snapshots and submit scores from an Android game.",
+            "To test TypeANumber, create achievements and leaderboards and configure their identifiers."
+          ]
+        },
+        {
+          "repo": "playgameservices/play-games-plugin-for-unity",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-04",
+          "archived": false,
+          "es": [
+            "Desbloquea logros y muestra las clasificaciones de Google Play Games desde Unity.",
+            "Si usas ProGuard, incorpora las reglas del complemento antes de probar la versión de producción."
+          ],
+          "en": [
+            "Unlock achievements and display Google Play Games leaderboards from Unity.",
+            "If you use ProGuard, include the plugin rules before testing your release build."
+          ]
+        },
+        {
+          "repo": "heroiclabs/nakama-java",
+          "license": "Apache-2.0",
+          "pushed": "2024-12-02",
+          "archived": false,
+          "es": [
+            "Conecta un juego Android en Java con Nakama para buscar rivales y gestionar partidas en tiempo real.",
+            "Necesitas un servidor Nakama y el permiso INTERNET en el manifiesto de Android."
+          ],
+          "en": [
+            "Connect a Java Android game to Nakama to find opponents and manage real-time matches.",
+            "You need a Nakama server and the INTERNET permission in your Android manifest."
+          ]
+        },
+        {
+          "repo": "heroiclabs/nakama-unity",
+          "license": "NOASSERTION",
+          "pushed": "2026-11-08",
+          "archived": false,
+          "es": [
+            "Incorpora grupos de jugadores, chat y emparejamiento a un juego multijugador en Unity.",
+            "Si el servidor debe validar movimientos, implementa allí las reglas de la partida."
+          ],
+          "en": [
+            "Add player groups, chat and matchmaking to a multiplayer Unity game.",
+            "If the server must validate moves, implement the match rules there."
+          ]
+        },
+        {
+          "repo": "PlayFab/UnitySDK",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Usa PlayFab desde Unity para iniciar sesiones y almacenar el progreso de cada jugador.",
+            "Configura el identificador del título y mantén las claves secretas fuera del juego distribuido."
+          ],
+          "en": [
+            "Use PlayFab from Unity to sign players in and store their progress.",
+            "Configure the title ID and keep secret keys out of the shipped game."
+          ]
+        },
+        {
+          "repo": "firebase/firebase-android-sdk",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Sincroniza perfiles de jugadores con Firestore y ajusta la dificultad mediante Remote Config.",
+            "El repositorio excluye el código fuente de Firebase Authentication y Google Analytics."
+          ],
+          "en": [
+            "Sync player profiles with Firestore and tune difficulty through Remote Config.",
+            "The repository excludes the source code for Firebase Authentication and Google Analytics."
+          ]
+        },
+        {
+          "repo": "firebase/quickstart-android",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-10",
+          "archived": false,
+          "es": [
+            "Prueba los ejemplos de Firebase en Android Studio antes de integrar notificaciones o bases de datos.",
+            "Registra cada aplicación de ejemplo con su identificador y descarga el archivo de configuración correspondiente."
+          ],
+          "en": [
+            "Test Firebase samples in Android Studio before integrating notifications or databases.",
+            "Register each sample app with its application ID and download the corresponding configuration file."
+          ]
+        },
+        {
+          "repo": "RevenueCat/purchases-android",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Gestiona suscripciones de Google Play y comprueba qué jugadores tienen acceso a contenido prémium.",
+            "El SDK requiere Android 6 y las pantallas de compra integradas requieren Android 7 o posterior."
+          ],
+          "en": [
+            "Manage Google Play subscriptions and check which players have access to premium content.",
+            "The SDK requires Android 6 and the built-in paywalls require Android 7 or later."
+          ]
+        },
+        {
+          "repo": "godot-sdk-integrations/godot-google-play-billing",
+          "license": "MIT",
+          "pushed": "2026-09-25",
+          "archived": false,
+          "es": [
+            "Vende monedas virtuales y desbloquea niveles mediante compras de Google Play en Godot.",
+            "Usa la rama principal con Godot 4.2 o posterior y consulta la rama 1.x para versiones anteriores."
+          ],
+          "en": [
+            "Sell virtual currency and unlock levels through Google Play purchases in Godot.",
+            "Use the main development branch with Godot 4.2 or later and check branch 1.x for older versions."
+          ]
+        },
+        {
+          "repo": "google/play-asset-delivery-unity",
+          "license": "NOASSERTION",
+          "pushed": "2025-04-03",
+          "archived": false,
+          "es": [
+            "Distribuye mapas y texturas de Unity mediante paquetes de recursos descargables de Google Play.",
+            "Si ofreces mapas bajo demanda, comprueba que la descarga haya terminado antes de cargarlos."
+          ],
+          "en": [
+            "Distribute Unity maps and textures through downloadable Google Play asset packs.",
+            "If you offer maps on demand, check that downloads have finished before loading them."
+          ]
+        },
+        {
+          "repo": "google/play-in-app-updates-unity",
+          "license": "NOASSERTION",
+          "pushed": "2025-02-05",
+          "archived": false,
+          "es": [
+            "Avisa a los jugadores desde Unity cuando Google Play tenga una actualización disponible.",
+            "Elige actualizaciones flexibles para cambios opcionales e inmediatas cuando la versión anterior impida jugar en línea."
+          ],
+          "en": [
+            "Notify players from Unity when a Google Play update becomes available.",
+            "Choose flexible updates for optional changes and immediate updates when older versions prevent online play."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Arte, niveles y sonido",
+      "en": "Art, levels and sound",
+      "repos": [
+        {
+          "repo": "mapeditor/tiled",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Diseña mapas de teselas y marca colisiones, portales y puntos de aparición en capas de objetos.",
+            "Antes de elegir TMX o JSON, comprueba qué formatos y capas admite tu importador."
+          ],
+          "en": [
+            "Design tile maps and mark collisions, portals and spawn points on object layers.",
+            "Before choosing TMX or JSON, check which formats and layers your importer supports."
+          ]
+        },
+        {
+          "repo": "deepnight/ldtk",
+          "license": "MIT",
+          "pushed": "2026-11-24",
+          "archived": false,
+          "es": [
+            "Define entidades con campos personalizados y genera terreno automáticamente mediante reglas de colocación de teselas.",
+            "Si cargas niveles por separado, incluye los archivos externos de cada nivel en el paquete de Android."
+          ],
+          "en": [
+            "Define entities with custom fields and generate terrain automatically using tile placement rules.",
+            "If you load levels separately, include each external level file in the Android package."
+          ]
+        },
+        {
+          "repo": "aseprite/aseprite",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Anima personajes por fotogramas y exporta hojas de sprites con etiquetas para cada movimiento.",
+            "Consulta la licencia de Aseprite antes de redistribuir una compilación del editor."
+          ],
+          "en": [
+            "Animate characters frame by frame and export sprite sheets with tags for each move.",
+            "Check the Aseprite license before redistributing a build of the editor."
+          ]
+        },
+        {
+          "repo": "Orama-Interactive/Pixelorama",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Dibuja teselas y previsualiza su repetición para detectar uniones visibles en los fondos.",
+            "Para conservar los bordes del pixel art, prueba el filtrado por vecino más cercano en Android."
+          ],
+          "en": [
+            "Draw tiles and preview repeating patterns to spot visible seams in backgrounds.",
+            "To preserve crisp pixel art edges, test nearest-neighbor filtering on Android."
+          ]
+        },
+        {
+          "repo": "blender/blender",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Modela personajes de baja densidad poligonal, crea esqueletos y anima ciclos de marcha.",
+            "Comprueba en el dispositivo cómo afectan los huesos y los materiales al tiempo de renderizado."
+          ],
+          "en": [
+            "Model low-poly characters, build skeletons and animate walk cycles.",
+            "Check how bones and materials affect rendering time on the device."
+          ]
+        },
+        {
+          "repo": "KhronosGroup/glTF-Blender-IO",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-16",
+          "archived": false,
+          "es": [
+            "Exporta escenas animadas de Blender como archivos GLB para cargarlas en el juego.",
+            "Convierte los materiales procedimentales en texturas cuando glTF no pueda representar sus nodos."
+          ],
+          "en": [
+            "Export animated Blender scenes as GLB files for loading into the game.",
+            "Bake procedural materials into textures when glTF cannot represent their nodes."
+          ]
+        },
+        {
+          "repo": "donmccurdy/glTF-Transform",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Automatiza la eliminación de recursos duplicados y el redimensionado de texturas en modelos glTF.",
+            "Comprueba qué extensiones admite el cargador de Android antes de activar la compresión."
+          ],
+          "en": [
+            "Automate resource deduplication and texture resizing in glTF models.",
+            "Check which extensions the Android loader supports before enabling compression."
+          ]
+        },
+        {
+          "repo": "zeux/meshoptimizer",
+          "license": "MIT",
+          "pushed": "2026-12-13",
+          "archived": false,
+          "es": [
+            "Genera versiones simplificadas de las mallas para mostrar objetos lejanos con menos triángulos.",
+            "Revisa las siluetas y las costuras de textura antes de fijar el grado de simplificación."
+          ],
+          "en": [
+            "Generate simplified meshes to render distant objects with fewer triangles.",
+            "Inspect silhouettes and texture seams before choosing how aggressively to simplify meshes."
+          ]
+        },
+        {
+          "repo": "BinomialLLC/basis_universal",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-07",
+          "archived": false,
+          "es": [
+            "Comprime texturas una vez y transcodifícalas al formato que admita la GPU de cada dispositivo.",
+            "Compara ETC1S y UASTC según el tamaño de descarga, la calidad visual y el tiempo de carga."
+          ],
+          "en": [
+            "Compress textures once and transcode them to a format supported by each device’s GPU.",
+            "Compare ETC1S and UASTC for download size, visual quality and loading time."
+          ]
+        },
+        {
+          "repo": "audacity/audacity",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Recorta grabaciones, elimina ruido de fondo y ajusta el volumen de los diálogos.",
+            "Escucha las voces en altavoces de móvil para comprobar si se entienden con la música."
+          ],
+          "en": [
+            "Trim recordings, remove background noise and adjust dialogue volume.",
+            "Listen through phone speakers to check whether dialogue remains clear over the music."
+          ]
+        },
+        {
+          "repo": "LMMS/lmms",
+          "license": "GPL-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Compón música por patrones y exporta bucles separados para exploración y combate.",
+            "Prueba el bucle con el códec final para detectar pausas entre repeticiones."
+          ],
+          "en": [
+            "Compose pattern-based music and export separate loops for exploration and combat.",
+            "Test the loop with the final codec to catch gaps between repetitions."
+          ]
+        },
+        {
+          "repo": "chr15m/jsfxr",
+          "license": "Unlicense",
+          "pushed": "2026-05-05",
+          "archived": false,
+          "es": [
+            "Genera efectos retro de saltos, disparos y monedas ajustando el tono y la envolvente.",
+            "Exporta los efectos como WAV si prefieres evitar una dependencia de JavaScript en Android."
+          ],
+          "en": [
+            "Generate retro jump, laser and coin sounds by adjusting pitch and envelope settings.",
+            "Export effects as WAV files to avoid adding a JavaScript dependency on Android."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Kotlin, estado y navegación",
+      "en": "Kotlin, state and navigation",
+      "repos": [
+        {
+          "repo": "google/dagger",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Inyecta dependencias en actividades y modelos de vista con Hilt.",
+            "Elige el componente que debe conservar cada instancia durante las rotaciones de pantalla."
+          ],
+          "en": [
+            "Inject dependencies into activities and view models with Hilt.",
+            "Choose which component should retain each instance across screen rotations."
+          ]
+        },
+        {
+          "repo": "InsertKoinIO/koin",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Define módulos de Kotlin para proporcionar servicios compartidos y crear modelos de vista.",
+            "Activa el complemento del compilador para detectar dependencias ausentes durante la compilación."
+          ],
+          "en": [
+            "Define Kotlin modules to supply shared services and create view models.",
+            "Enable the compiler plugin to catch missing dependencies at build time."
+          ]
+        },
+        {
+          "repo": "evant/kotlin-inject",
+          "license": "Apache-2.0",
+          "pushed": "2026-01-07",
+          "archived": false,
+          "es": [
+            "Genera implementaciones de componentes que construyen objetos a partir de sus dependencias.",
+            "Configura KSP y define qué instancias deben durar tanto como el componente."
+          ],
+          "en": [
+            "Generate component implementations that construct objects from their dependencies.",
+            "Configure KSP and decide which instances should live as long as their component."
+          ]
+        },
+        {
+          "repo": "Kotlin/kotlinx.coroutines",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Ejecuta tareas en paralelo y combina sus resultados con corrutinas de Kotlin.",
+            "Vincula cada tarea al ciclo de vida adecuado para cancelar el trabajo innecesario."
+          ],
+          "en": [
+            "Run tasks in parallel and combine their results using Kotlin coroutines.",
+            "Tie each task to the appropriate lifecycle to cancel unnecessary work."
+          ]
+        },
+        {
+          "repo": "ReactiveCircus/FlowBinding",
+          "license": "Apache-2.0",
+          "pushed": "2023-03-09",
+          "archived": false,
+          "es": [
+            "Convierte clics y cambios de texto en flujos de Kotlin para filtrar eventos.",
+            "Úsalo con vistas tradicionales de Android y cancela la suscripción al destruir la vista."
+          ],
+          "en": [
+            "Convert clicks and text changes into Kotlin flows for event filtering.",
+            "Use it with traditional Android views and cancel collection when the view is destroyed."
+          ]
+        },
+        {
+          "repo": "cashapp/molecule",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-15",
+          "archived": false,
+          "es": [
+            "Combina datos en funciones de Compose que producen un StateFlow para la pantalla.",
+            "Elige la recomposición inmediata si el contexto carece de reloj de fotogramas."
+          ],
+          "en": [
+            "Combine data in Compose functions that produce a StateFlow for the screen.",
+            "Choose immediate recomposition when the context lacks a frame clock."
+          ]
+        },
+        {
+          "repo": "orbit-mvi/orbit-mvi",
+          "license": "Apache-2.0",
+          "pushed": "2026-08-31",
+          "archived": false,
+          "es": [
+            "Procesa acciones en un ViewModel y emite efectos puntuales como avisos al usuario.",
+            "Decide qué información debe seguir visible al recrear la pantalla y guárdala en el estado."
+          ],
+          "en": [
+            "Process actions in a ViewModel and emit one-off effects such as user notifications.",
+            "Decide which information should survive screen recreation and keep it in state."
+          ]
+        },
+        {
+          "repo": "arkivanov/MVIKotlin",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-01",
+          "archived": false,
+          "es": [
+            "Centraliza el estado de una función en un Store y reproduce sus cambios al depurar.",
+            "Define el alcance de cada Store y elige por separado cómo gestionar la navegación."
+          ],
+          "en": [
+            "Centralize feature state in a Store and replay its changes during debugging.",
+            "Define the scope of each Store and choose a separate approach to navigation."
+          ]
+        },
+        {
+          "repo": "arkivanov/Decompose",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Organiza pantallas en componentes con ciclos de vida propios y navegación anidada.",
+            "Define qué componente padre controla la pila de navegación de cada sección."
+          ],
+          "en": [
+            "Organize screens into components with independent lifecycles and nested navigation.",
+            "Decide which parent component controls each section’s navigation stack."
+          ]
+        },
+        {
+          "repo": "adrielcafe/voyager",
+          "license": "MIT",
+          "pushed": "2026-06-06",
+          "archived": false,
+          "es": [
+            "Gestiona una pila de pantallas de Compose dentro de una sola actividad.",
+            "Decide si cada ScreenModel pertenece a una pantalla o se comparte mediante el navegador."
+          ],
+          "en": [
+            "Manage a stack of Compose screens inside a single activity.",
+            "Decide whether each ScreenModel belongs to one screen or is shared through the navigator."
+          ]
+        },
+        {
+          "repo": "slackhq/circuit",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Separa la lógica de presentación de cada pantalla de Compose del código que dibuja la interfaz.",
+            "Define qué estado expone el presentador y qué eventos puede enviarle la interfaz."
+          ],
+          "en": [
+            "Separate presentation logic for each Compose screen from the code that renders the interface.",
+            "Define the state the presenter exposes and the events the interface can send back."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Privacidad e identidad",
+      "en": "Privacy and identity",
+      "repos": [
+        {
+          "repo": "android/identity-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-03",
+          "archived": false,
+          "es": [
+            "Compara cómo Credential Manager ofrece claves de acceso, contraseñas e inicio de sesión con Google.",
+            "Configura tu servidor para verificar las claves de acceso en tu propio dominio."
+          ],
+          "en": [
+            "Compare how Credential Manager offers passkeys, passwords and Sign in with Google.",
+            "Configure your server to verify passkeys on your own domain."
+          ]
+        },
+        {
+          "repo": "openid/AppAuth-Android",
+          "license": "Apache-2.0",
+          "pushed": "2026-03-22",
+          "archived": false,
+          "es": [
+            "Inicia sesiones con OpenID Connect en una pestaña del navegador sin pedir contraseñas dentro de la aplicación.",
+            "Registra la misma URI de redirección en el proveedor de identidad y en la aplicación."
+          ],
+          "en": [
+            "Sign users in with OpenID Connect through a browser tab without collecting passwords inside the app.",
+            "Register the same redirect URI with the identity provider and in the app."
+          ]
+        },
+        {
+          "repo": "google/accompanist",
+          "license": "Apache-2.0",
+          "pushed": "2025-08-18",
+          "archived": false,
+          "es": [
+            "Actualiza la interfaz de Jetpack Compose según el permiso de cámara que haya concedido el usuario.",
+            "Solicita el permiso al pulsar un botón para evitar solicitudes repetidas durante la recomposición."
+          ],
+          "en": [
+            "Update the Jetpack Compose interface based on whether the user granted camera access.",
+            "Request permission on a button tap to avoid repeated prompts during recomposition."
+          ]
+        },
+        {
+          "repo": "permissions-dispatcher/PermissionsDispatcher",
+          "license": "Apache-2.0",
+          "pushed": "2023-11-10",
+          "archived": false,
+          "es": [
+            "Usa anotaciones para separar la explicación de un permiso de la respuesta ante una denegación.",
+            "En Kotlin, elige entre las extensiones KTX y el procesamiento de anotaciones con kapt."
+          ],
+          "en": [
+            "Use annotations to separate the permission rationale from the response to a denial.",
+            "In Kotlin, choose between KTX extensions and annotation processing with kapt."
+          ]
+        },
+        {
+          "repo": "auth0/Auth0.Android",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Guarda las credenciales de Auth0 y renueva automáticamente los tokens de acceso caducados.",
+            "Para renovar la sesión sin intervención del usuario, solicita acceso sin conexión y conserva el token de renovación."
+          ],
+          "en": [
+            "Store Auth0 credentials and automatically renew expired access tokens.",
+            "To renew sessions without user interaction, request offline access and retain the refresh token."
+          ]
+        },
+        {
+          "repo": "bitwarden/android",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Estudia cómo un gestor de contraseñas integra el autocompletado y el desbloqueo biométrico en Android.",
+            "Usa la aplicación como referencia y adapta el flujo a tus propias reglas de desbloqueo."
+          ],
+          "en": [
+            "Study how a password manager integrates autofill and biometric unlocking on Android.",
+            "Use the app as a reference and adapt the flow to your own unlocking rules."
+          ]
+        },
+        {
+          "repo": "duckduckgo/Android",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Examina cómo el navegador permite borrar el historial y los datos de navegación desde la interfaz principal.",
+            "Inicializa los submódulos de Git antes de compilar el navegador para explorar estos controles."
+          ],
+          "en": [
+            "Examine how the browser lets users clear history and browsing data from the main interface.",
+            "Initialize the Git submodules before building the browser to explore these controls."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Hardware y formatos de pantalla",
+      "en": "Hardware and form factors",
+      "repos": [
+        {
+          "repo": "android/camera-samples",
+          "license": "NOASSERTION",
+          "pushed": "2026-11-03",
+          "archived": false,
+          "es": [
+            "Compara cómo implementar la vista previa y la captura de fotos con CameraX y Camera2.",
+            "Comprueba las capacidades de cada cámara antes de ofrecer controles manuales."
+          ],
+          "en": [
+            "Compare how CameraX and Camera2 implement camera previews and photo capture.",
+            "Check each camera’s capabilities before offering manual controls to users."
+          ]
+        },
+        {
+          "repo": "phyphox/phyphox-android",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-14",
+          "archived": false,
+          "es": [
+            "Estudia cómo registrar y representar la aceleración del teléfono en experimentos de física.",
+            "Revisa las obligaciones de la GPL antes de redistribuir una versión modificada."
+          ],
+          "en": [
+            "Study how to record and plot phone acceleration during physics experiments.",
+            "Review GPL obligations before redistributing a modified version of the app."
+          ]
+        },
+        {
+          "repo": "googlemaps/android-maps-compose",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Integra mapas interactivos en Compose y sincroniza la posición de la cámara con la interfaz.",
+            "Configura una clave del SDK de Maps para Android y habilita la facturación del proyecto."
+          ],
+          "en": [
+            "Embed interactive maps in Compose and synchronize the camera position with the UI.",
+            "Configure a Maps SDK for Android key and enable billing for the project."
+          ]
+        },
+        {
+          "repo": "googlemaps/android-maps-utils",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Agrupa marcadores cercanos y genera mapas de calor a partir de coordenadas geográficas.",
+            "Usa agrupaciones para contar ubicaciones y mapas de calor para comparar densidades."
+          ],
+          "en": [
+            "Cluster nearby markers and generate heatmaps from geographic coordinates.",
+            "Use clusters to count locations and heatmaps to compare densities."
+          ]
+        },
+        {
+          "repo": "nordicsemi/Android-BLE-Library",
+          "license": "BSD-3-Clause",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Organiza las lecturas y escrituras GATT en una cola para comunicarte con periféricos Bluetooth LE.",
+            "Para descubrir dispositivos cercanos necesitas la API de Android o una biblioteca de escaneo."
+          ],
+          "en": [
+            "Queue GATT reads and writes to communicate with Bluetooth LE peripherals.",
+            "Discovering nearby devices requires the Android scanning API or a separate scanner library."
+          ]
+        },
+        {
+          "repo": "nordicsemi/Android-Scanner-Compat-Library",
+          "license": "BSD-3-Clause",
+          "pushed": "2026-12-12",
+          "archived": false,
+          "es": [
+            "Filtra anuncios Bluetooth LE y recibe resultados por lotes en distintas versiones de Android.",
+            "Mide el consumo de batería cuando la biblioteca emule por software el filtrado de anuncios."
+          ],
+          "en": [
+            "Filter Bluetooth LE advertisements and receive batched results across Android versions.",
+            "Measure battery use when the library emulates advertisement filtering in software."
+          ]
+        },
+        {
+          "repo": "google-ar/arcore-android-sdk",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-08",
+          "archived": false,
+          "es": [
+            "Detecta superficies y coloca objetos virtuales que mantengan su posición al mover el teléfono.",
+            "Comprueba la compatibilidad con ARCore antes de activar la experiencia de realidad aumentada."
+          ],
+          "en": [
+            "Detect surfaces and place virtual objects that stay anchored as the phone moves.",
+            "Check for ARCore support before enabling the augmented reality experience."
+          ]
+        },
+        {
+          "repo": "android/wear-os-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Intercambia datos entre un reloj Wear OS y un teléfono mediante Data Layer.",
+            "Prueba la sincronización con dispositivos vinculados y comprueba qué sucede al perder la conexión."
+          ],
+          "en": [
+            "Exchange data between a Wear OS watch and a phone using Data Layer.",
+            "Test synchronization on paired devices and check what happens when the connection drops."
+          ]
+        },
+        {
+          "repo": "android/health-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Recoge métricas de actividad del reloj y estudia cómo compartir registros mediante Health Connect.",
+            "Elige Health Services para medir en el reloj y Health Connect para intercambiar registros entre aplicaciones."
+          ],
+          "en": [
+            "Collect activity metrics from a watch and explore sharing records through Health Connect.",
+            "Choose Health Services for watch measurements and Health Connect to exchange records between apps."
+          ]
+        },
+        {
+          "repo": "android/tv-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-11-18",
+          "archived": false,
+          "es": [
+            "Construye un catálogo de vídeos navegable con mando siguiendo el ejemplo de JetStreamCompose.",
+            "Verifica que el foco siga visible al desplazarte entre filas con la cruceta."
+          ],
+          "en": [
+            "Build a video catalog with remote control navigation using JetStreamCompose as a reference.",
+            "Verify that focus stays visible when moving between rows with the directional pad."
+          ]
+        },
+        {
+          "repo": "android/car-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-06-03",
+          "archived": false,
+          "es": [
+            "Explora cómo mostrar puntos de recarga mediante las plantillas de Car App Library.",
+            "Distingue entre la proyección desde el teléfono con Android Auto y la ejecución local en Android Automotive OS."
+          ],
+          "en": [
+            "Explore how to display charging stations using Car App Library templates.",
+            "Distinguish phone projection through Android Auto from running locally on Android Automotive OS."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "IA en el dispositivo",
+      "en": "On-device AI",
+      "repos": [
+        {
+          "repo": "google-ai-edge/gallery",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Compara modelos generativos en tu teléfono Android con las mismas preguntas e imágenes.",
+            "Descarga los modelos antes de trabajar sin conexión y comprueba cuánto espacio ocupan."
+          ],
+          "en": [
+            "Compare generative models on your Android phone using the same prompts and images.",
+            "Download models before going offline and check how much storage they use."
+          ]
+        },
+        {
+          "repo": "google-ai-edge/LiteRT",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Integra un modelo de segmentación para separar el fondo de la imagen en tiempo real.",
+            "Mide la latencia en cada dispositivo antes de elegir entre CPU y GPU."
+          ],
+          "en": [
+            "Integrate a segmentation model to separate image backgrounds in real time.",
+            "Measure latency on each device before choosing between CPU and GPU."
+          ]
+        },
+        {
+          "repo": "google-ai-edge/mediapipe",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Extrae puntos de referencia de la mano para controlar una interfaz Android mediante movimientos de los dedos.",
+            "Convierte las coordenadas del modelo al sistema de la pantalla antes de dibujar los puntos."
+          ],
+          "en": [
+            "Extract hand landmarks to control an Android interface with finger movements.",
+            "Convert model coordinates to screen coordinates before drawing the landmarks."
+          ]
+        },
+        {
+          "repo": "google-ai-edge/mediapipe-samples",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Prueba el reconocimiento de gestos con CameraX y visualiza los resultados sobre el vídeo.",
+            "Ajusta los umbrales de confianza con grabaciones representativas para reducir las detecciones falsas."
+          ],
+          "en": [
+            "Test gesture recognition with CameraX and display results over the video feed.",
+            "Tune confidence thresholds using representative recordings to reduce false detections."
+          ]
+        },
+        {
+          "repo": "pytorch/executorch",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Ejecuta modelos de PyTorch exportados en Android mediante las bibliotecas de integración del proyecto.",
+            "Comprueba que el motor elegido admite las operaciones del modelo antes de distribuir la aplicación."
+          ],
+          "en": [
+            "Run exported PyTorch models on Android using the project’s integration libraries.",
+            "Check that the selected backend supports the model’s operations before shipping the app."
+          ]
+        },
+        {
+          "repo": "mlc-ai/mlc-llm",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-12",
+          "archived": false,
+          "es": [
+            "Compila modelos de lenguaje para generar respuestas locales en una aplicación Android con MLCEngine.",
+            "Verifica la compatibilidad con Vulkan y mide el consumo de memoria con conversaciones largas."
+          ],
+          "en": [
+            "Compile language models to generate responses locally in an Android app with MLCEngine.",
+            "Check Vulkan compatibility and measure memory usage during long conversations."
+          ]
+        },
+        {
+          "repo": "ggml-org/whisper.cpp",
+          "license": "MIT",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Transcribe grabaciones en Android sin enviar el audio a un servidor.",
+            "Empieza con los modelos tiny o base y conserva la estructura de carpetas del ejemplo."
+          ],
+          "en": [
+            "Transcribe recordings on Android without sending audio to a server.",
+            "Start with the tiny or base models and preserve the sample’s directory structure."
+          ]
+        },
+        {
+          "repo": "k2-fsa/sherpa-onnx",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Genera subtítulos en directo a partir del micrófono de un dispositivo Android sin conexión.",
+            "Elige un modelo que admita reconocimiento continuo y cubra los idiomas previstos."
+          ],
+          "en": [
+            "Generate live captions from an Android device’s microphone without an internet connection.",
+            "Choose a model that supports streaming recognition and covers your target languages."
+          ]
+        },
+        {
+          "repo": "alphacep/vosk-android-demo",
+          "license": "Apache-2.0",
+          "pushed": "2025-12-08",
+          "archived": false,
+          "es": [
+            "Prueba el reconocimiento de voz y la identificación de hablantes sin conexión en Android.",
+            "Usa un modelo acústico del idioma de destino y prueba voces con distintos acentos."
+          ],
+          "en": [
+            "Try offline speech recognition and speaker identification on Android.",
+            "Use an acoustic model for the target language and test voices with different accents."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Herramientas de desarrollo",
+      "en": "Development tools",
+      "repos": [
+        {
+          "repo": "Genymobile/scrcpy",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Duplica la pantalla del móvil en el ordenador y controla la aplicación con teclado y ratón.",
+            "La retransmisión de audio requiere Android 11 o una versión posterior."
+          ],
+          "en": [
+            "Mirror your phone screen on a computer and control the app with a keyboard and mouse.",
+            "Audio forwarding requires a device running Android 11 or later."
+          ]
+        },
+        {
+          "repo": "Genymobile/gnirehtet",
+          "license": "Apache-2.0",
+          "pushed": "2024-08-11",
+          "archived": false,
+          "es": [
+            "Comparte la conexión a internet del ordenador con un móvil Android mediante ADB.",
+            "El proyecto solo atiende problemas graves y admite tráfico IPv4."
+          ],
+          "en": [
+            "Share your computer’s internet connection with an Android phone over ADB.",
+            "The project only addresses major issues and supports IPv4 traffic."
+          ]
+        },
+        {
+          "repo": "yume-chan/ya-webadb",
+          "license": "MIT",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Incorpora comandos ADB en una herramienta web con un cliente escrito en TypeScript.",
+            "Para conectar dispositivos por USB, el navegador debe admitir WebUSB."
+          ],
+          "en": [
+            "Add ADB commands to a web tool using a TypeScript client.",
+            "Connecting devices over USB requires a browser that supports WebUSB."
+          ]
+        },
+        {
+          "repo": "pbreault/adb-idea",
+          "license": "Apache-2.0",
+          "pushed": "2026-05-11",
+          "archived": false,
+          "es": [
+            "Reinicia la aplicación o borra sus datos desde el menú de Android Studio.",
+            "Elige reiniciar sin borrar datos si quieres conservar la sesión del usuario."
+          ],
+          "en": [
+            "Restart the app or clear its data from the Android Studio menu.",
+            "Choose restart without clearing data to keep the user signed in."
+          ]
+        },
+        {
+          "repo": "AndroidIDEOfficial/AndroidIDE",
+          "license": "GPL-3.0",
+          "pushed": "2024-10-18",
+          "archived": true,
+          "es": [
+            "Edita y compila aplicaciones Android directamente en el móvil con un editor visual de atributos.",
+            "El proyecto ya no recibe mantenimiento, así que comprueba la compatibilidad con tu SDK."
+          ],
+          "en": [
+            "Edit and build Android apps on your phone with a visual attribute editor.",
+            "The project is no longer maintained, so check compatibility with your SDK."
+          ]
+        },
+        {
+          "repo": "Sketchware-Pro/Sketchware-Pro",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Diseña pantallas y programa la lógica de una aplicación Android con bloques visuales desde el móvil.",
+            "Resulta útil para prototipos cuando prefieres conectar bloques en una pantalla táctil."
+          ],
+          "en": [
+            "Design screens and program Android app logic with visual blocks on your phone.",
+            "It suits prototyping when you prefer connecting blocks on a touchscreen."
+          ]
+        },
+        {
+          "repo": "airbnb/Showkase",
+          "license": "Apache-2.0",
+          "pushed": "2026-10-26",
+          "archived": false,
+          "es": [
+            "Genera un catálogo navegable de componentes, colores y estilos tipográficos de Jetpack Compose.",
+            "Proporciona datos de ejemplo con PreviewParameter para los componentes que requieren argumentos."
+          ],
+          "en": [
+            "Generate a browsable catalog of Jetpack Compose components, colors and typography styles.",
+            "Supply sample data through PreviewParameter for components that require arguments."
+          ]
+        },
+        {
+          "repo": "google/android-classyshark",
+          "license": "Apache-2.0",
+          "pushed": "2023-05-19",
+          "archived": true,
+          "es": [
+            "Explora las clases y dependencias de un APK sin abrir el proyecto original.",
+            "Úsalo para examinar el contenido compilado cuando solo tienes el paquete distribuido."
+          ],
+          "en": [
+            "Browse classes and dependencies in an APK without opening the original project.",
+            "Use it to inspect compiled contents when only the distributed package is available."
+          ]
+        },
+        {
+          "repo": "crowdin/android-studio-plugin",
+          "license": "MIT",
+          "pushed": "2026-11-27",
+          "archived": false,
+          "es": [
+            "Sube cadenas nuevas a Crowdin y descarga traducciones desde Android Studio.",
+            "Necesitas acceso al proyecto de Crowdin para sincronizar los archivos de recursos."
+          ],
+          "en": [
+            "Upload new strings to Crowdin and download translations from Android Studio.",
+            "You need access to the Crowdin project to synchronize resource files."
+          ]
+        },
+        {
+          "repo": "WeblateOrg/weblate",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Coordina la traducción de archivos strings.xml de Android con el equipo desde el navegador.",
+            "Elige entre administrar tu propia instancia o usar el servicio alojado de Weblate."
+          ],
+          "en": [
+            "Coordinate Android strings.xml translations with your team in a browser.",
+            "Choose between managing your own instance and using Weblate’s hosted service."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Agentes y especificaciones",
+      "en": "Agents and specifications",
+      "repos": [
+        {
+          "repo": "android/skills",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Instala r8-analyzer para que el agente investigue problemas de optimización con R8 en Android.",
+            "Especifica la habilidad al instalarla porque el comando predeterminado solo instala android-cli."
+          ],
+          "en": [
+            "Install r8-analyzer to help the agent investigate R8 optimization issues on Android.",
+            "Name the skill during installation because the default command only installs android-cli."
+          ]
+        },
+        {
+          "repo": "agentsmd/agents.md",
+          "license": "MIT",
+          "pushed": "2026-09-10",
+          "archived": false,
+          "es": [
+            "Documenta en AGENTS.md los comandos de Gradle y las convenciones de Kotlin del proyecto.",
+            "Comprueba que tu asistente lea las instrucciones específicas de cada módulo."
+          ],
+          "en": [
+            "Document the project’s Gradle commands and Kotlin conventions in AGENTS.md.",
+            "Check that your assistant reads the instructions specific to each module."
+          ]
+        },
+        {
+          "repo": "github/spec-kit",
+          "license": "MIT",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Convierte los requisitos de una pantalla de Compose en una especificación, un plan y tareas.",
+            "Revisa los criterios de aceptación antes de que el agente genere las tareas."
+          ],
+          "en": [
+            "Turn requirements for a Compose screen into a specification, a plan and tasks.",
+            "Review acceptance criteria before the agent generates the tasks."
+          ]
+        },
+        {
+          "repo": "Fission-AI/OpenSpec",
+          "license": "MIT",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Describe cómo cambiará la navegación de una aplicación existente mediante una propuesta y diferencias de especificación.",
+            "Antes de archivar el cambio, verifica que las pruebas cubran el comportamiento nuevo."
+          ],
+          "en": [
+            "Describe navigation changes in an existing app through a proposal and specification deltas.",
+            "Before archiving the change, verify that tests cover the new behavior."
+          ]
+        },
+        {
+          "repo": "obra/superpowers",
+          "license": "MIT",
+          "pushed": "2026-12-18",
+          "archived": false,
+          "es": [
+            "Guía al agente desde el diseño de un ViewModel hasta su implementación mediante pruebas.",
+            "Reserva el proceso completo para cambios que justifiquen una revisión previa del diseño."
+          ],
+          "en": [
+            "Guide the agent from designing a ViewModel through implementing it with test-driven development.",
+            "Reserve the full process for changes that warrant an upfront design review."
+          ]
+        },
+        {
+          "repo": "openai/codex",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-19",
+          "archived": false,
+          "es": [
+            "Pide a Codex que reproduzca un fallo de Gradle y pruebe una corrección desde la terminal.",
+            "Comprueba que el entorno del agente tenga acceso al JDK y al SDK de Android."
+          ],
+          "en": [
+            "Ask Codex to reproduce a Gradle failure and test a fix from the terminal.",
+            "Check that the agent’s environment can access the JDK and Android SDK."
+          ]
+        },
+        {
+          "repo": "Aider-AI/aider",
+          "license": "Apache-2.0",
+          "pushed": "2026-05-22",
+          "archived": false,
+          "es": [
+            "Refactoriza clases Kotlin relacionadas desde la terminal y revisa los cambios en Git.",
+            "Limita los archivos de la conversación para controlar el consumo de contexto del modelo."
+          ],
+          "en": [
+            "Refactor related Kotlin classes from the terminal and review the changes in Git.",
+            "Limit the files in the conversation to manage the model’s context usage."
+          ]
+        },
+        {
+          "repo": "mobile-next/mobile-mcp",
+          "license": "Apache-2.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Permite que un agente recorra el inicio de sesión en un emulador Android mediante MCP.",
+            "Usa una cuenta de prueba porque el agente puede interactuar con la aplicación abierta."
+          ],
+          "en": [
+            "Let an agent walk through the sign-in flow on an Android emulator via MCP.",
+            "Use a test account because the agent can interact with the open app."
+          ]
+        }
+      ]
+    },
+    {
+      "es": "Juegos publicados",
+      "en": "Published games",
+      "repos": [
+        {
+          "repo": "Anuken/Mindustry",
+          "license": "GPL-3.0",
+          "pushed": "2026-11-18",
+          "archived": false,
+          "es": [
+            "Estudia cómo un juego de estrategia separa la simulación del lanzador de Android.",
+            "Revisa las dependencias de Arc y los pasos de compilación de la rama elegida."
+          ],
+          "en": [
+            "See how a strategy game separates simulation from its Android launcher.",
+            "Check Arc dependencies and the build steps for your chosen branch."
+          ]
+        },
+        {
+          "repo": "00-Evan/shattered-pixel-dungeon",
+          "license": "GPL-3.0",
+          "pushed": "2026-12-17",
+          "archived": false,
+          "es": [
+            "Explora cómo compartir las reglas de un juego por turnos entre móvil y escritorio.",
+            "Lee las condiciones de distribución del proyecto antes de publicar una variante."
+          ],
+          "en": [
+            "Explore how a turn-based game shares its rules across mobile and desktop.",
+            "Read the project’s distribution guidelines before publishing a variant."
+          ]
+        },
+        {
+          "repo": "yairm210/Unciv",
+          "license": "MPL-2.0",
+          "pushed": "2026-12-13",
+          "archived": false,
+          "es": [
+            "Examina cómo organizar reglas de estrategia configurables y traducir una interfaz de juego compleja.",
+            "Prueba el coste de procesar un turno con mapas grandes en móviles modestos."
+          ],
+          "en": [
+            "Examine how to organize configurable strategy rules and translate a complex game interface.",
+            "Measure turn processing time with large maps on low-end phones."
+          ]
+        },
+        {
+          "repo": "supertuxkart/stk-code",
+          "license": "NOASSERTION",
+          "pushed": "2026-12-11",
+          "archived": false,
+          "es": [
+            "Investiga cómo adaptar un juego de carreras 3D a dispositivos con OpenGL ES.",
+            "Descarga los recursos por separado y revisa sus licencias antes de reutilizarlos."
+          ],
+          "en": [
+            "Study how to adapt a 3D racing game to OpenGL ES devices.",
+            "Download assets separately and check their licenses before reusing them."
+          ]
+        }
+      ]
+    }
+  ]
+}

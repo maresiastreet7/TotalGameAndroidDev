@@ -1,0 +1,8 @@
+{
+  "type": "game",
+  "lang": "es",
+  "name": "Lumen Relay",
+  "package": "dev.totalgame.lumen",
+  "goal": "Crea un juego de reflejos en el que hay que tocar el rombo iluminado en una cuadrícula de 3 por 3.",
+  "acceptance": "El blanco cambia con cada acierto. Los fallos no suman. La pausa congela la cuenta atrás. Al terminar se puede repetir sin perder el récord."
+}

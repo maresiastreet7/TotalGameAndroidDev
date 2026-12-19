@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Lumen Relay</string>
+    <string name="ready">Toca el rombo iluminado. ¿Cuántos aciertos en 20 segundos?</string>
+    <string name="play">Empezar ronda</string>
+    <string name="pause">Pausar</string>
+    <string name="resume">Continuar</string>
+    <string name="again">Volver a jugar</string>
+    <string name="score">Aciertos %1$d  ·  %2$ds  ·  Récord %3$d</string>
+    <string name="paused">Ronda en pausa</string>
+    <string name="over">¡Tiempo! Aciertos %1$d  ·  Récord %2$d</string>
+    <string name="target">Rombo iluminado</string>
+    <string name="empty">Casilla vacía</string>
+</resources>

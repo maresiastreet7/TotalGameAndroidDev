@@ -1,0 +1,9 @@
+{
+  "type": "app",
+  "lang": "en",
+  "name": "Pocket Tally",
+  "package": "dev.totalgame.tally",
+  "goal": "Count completed tasks on one device, including when offline.",
+  "flow": "Tap Add one, review the new total and undo a mistaken tap.",
+  "acceptance": "The count never drops below zero and survives reopening the app."
+}

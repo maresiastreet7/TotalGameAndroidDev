@@ -1,0 +1,92 @@
+[
+  {
+    "key": "goal",
+    "es": ["¿Qué quieres crear y qué resultado debe obtener quien lo usa?", ""],
+    "en": ["What should we build and what outcome should the user get?", ""]
+  },
+  {
+    "key": "audience",
+    "es": ["¿A quién va dirigido y en qué contexto se usará? ¿Incluye menores?", "Prototipo para pruebas internas con adultos."],
+    "en": ["Who will use it, in what setting, and does that include children?", "Internal prototype for adult testers."]
+  },
+  {
+    "key": "scope",
+    "es": ["¿Qué es imprescindible en esta versión y qué puede esperar?", "Un recorrido completo, con recuperación de errores. Aplazar funciones secundarias."],
+    "en": ["What must ship now and what can wait?", "One complete flow with error recovery. Defer secondary features."]
+  },
+  {
+    "key": "loop", "type": "game",
+    "es": ["¿Qué hace el jugador en cada turno o segundo? ¿Cómo gana, pierde y vuelve a jugar?", "Ronda táctil de 20 segundos. Sumar un punto por acierto y permitir repetir."],
+    "en": ["What does the player do each turn or second? How do they win, lose and replay?", "A 20-second touch round. Score one point per hit and allow replay."]
+  },
+  {
+    "key": "controls", "type": "game",
+    "es": ["¿Qué controles, cámara, orientación y respuesta al toque necesitas?", "Vista 2D adaptable, toque directo y señal visual que se distingue sin color."],
+    "en": ["Which controls, camera, orientation and touch feedback do you need?", "Adaptive 2D view, direct taps and feedback distinguishable without color."]
+  },
+  {
+    "key": "progress", "type": "game",
+    "es": ["¿Cómo cambian dificultad, niveles, recompensas, guardado y pausa?", "Dificultad fija, récord local, pausa al salir y reanudación manual."],
+    "en": ["How should difficulty, levels, rewards, saves and pausing work?", "Fixed difficulty, local best, pause on backgrounding and manual resume."]
+  },
+  {
+    "key": "performance", "type": "game",
+    "es": ["¿Qué dispositivos, tamaño de descarga, FPS y consumo de batería son aceptables?", "Medir en un móvil de gama media. Detener actualizaciones en pausa y evitar trabajo por fotograma sin cambios."],
+    "en": ["Which devices, download size, FPS and battery use are acceptable?", "Measure on a mid-range phone. Stop updates when paused and avoid redundant per-frame work."]
+  },
+  {
+    "key": "flow", "type": "app",
+    "es": ["¿Qué pantallas, entradas, validaciones y resultados forman la tarea principal?", "Una pantalla, acción principal y opción de deshacer."],
+    "en": ["Which screens, inputs, validations and results make up the main task?", "One screen, primary action and undo."]
+  },
+  {
+    "key": "states", "type": "app",
+    "es": ["¿Qué se muestra al empezar sin datos, al cargar, al fallar o al volver?", "Estado inicial claro, errores recuperables y restauración del último valor local."],
+    "en": ["What should appear on empty, loading, failure and return states?", "Clear initial state, recoverable errors and restoration of the last local value."]
+  },
+  {
+    "key": "stack",
+    "es": ["¿Hay motor, lenguaje, librerías, código existente o límites técnicos obligatorios?", "Kotlin nativo y vistas de Android. Mantener el proyecto existente si lo hay."],
+    "en": ["Are any engines, languages, libraries, existing code or technical limits required?", "Native Kotlin and Android views. Preserve existing projects when applicable."]
+  },
+  {
+    "key": "devices",
+    "es": ["¿Qué versiones, formatos, orientaciones y dispositivos hay que admitir?", "Android 7 o posterior, móvil y tableta. Comprobar rotación y ventanas pequeñas."],
+    "en": ["Which OS versions, screen sizes, orientations and devices must work?", "Android 7 and up, phone and tablet. Check rotation and small windows."]
+  },
+  {
+    "key": "design",
+    "es": ["¿Qué estilo visual, sonido, animaciones y recursos con licencia se pueden usar?", "Formas originales, alto contraste y sin audio obligatorio ni recursos de terceros."],
+    "en": ["What visual style, audio, animation and licensed assets can we use?", "Original shapes, high contrast, no mandatory audio or third-party assets."]
+  },
+  {
+    "key": "accessibility",
+    "es": ["¿Qué idiomas y necesidades de accesibilidad debe cubrir?", "Español e inglés. Probar texto ampliado, TalkBack y controles de al menos 48 dp."],
+    "en": ["Which languages and accessibility needs should it cover?", "Spanish and English. Test enlarged text, TalkBack and controls at least 48 dp wide."]
+  },
+  {
+    "key": "network",
+    "es": ["¿Debe funcionar sin conexión? ¿Necesita cuentas, sincronización, multijugador o servidor?", "Sin conexión ni cuentas. Simular servicios que aún no estén definidos."],
+    "en": ["Must it work offline? Do we need accounts, sync, multiplayer or a backend?", "Offline without accounts. Stub any services still being defined."]
+  },
+  {
+    "key": "privacy",
+    "es": ["¿Qué datos, permisos, retención, borrado y consentimientos son necesarios?", "Solo estado local imprescindible, sin rastreo ni permisos sensibles. Borrado desde los ajustes de la aplicación."],
+    "en": ["Which data, permissions, retention, deletion and consent are necessary?", "Essential local state only, no tracking or sensitive permissions. Clear via system app settings."]
+  },
+  {
+    "key": "business",
+    "es": ["¿Habrá compras, anuncios, analítica, notificaciones o costes externos?", "Ninguno. No activar servicios de pago ni enviar datos reales."],
+    "en": ["Will there be purchases, ads, analytics, notifications or external costs?", "None. Do not activate paid services or transmit real data."]
+  },
+  {
+    "key": "acceptance",
+    "es": ["¿Qué pasos y resultados observables demostrarán que está terminado?", "Completar el recorrido principal, salir y volver, repetir sin red y comprobar el estado esperado."],
+    "en": ["Which steps and observable outcomes will prove completion?", "Complete the main flow, leave and return, repeat offline and verify expected state."]
+  },
+  {
+    "key": "delivery",
+    "es": ["¿Quién revisará la entrega y qué formato, plazo o canal necesita?", "Código, pruebas, informe y APK de depuración local. Sin distribución externa."],
+    "en": ["Who reviews the delivery and what format, deadline or channel do they need?", "Source, tests, report and local debug APK. No external distribution."]
+  }
+]

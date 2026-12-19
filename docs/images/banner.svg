@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="bannerTitle">
+  <title id="bannerTitle">TotalGame Android Dev · Kotlin · SDK 36 · ES + EN</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".6">
+      <stop stop-color="#0b1228"/><stop offset=".62" stop-color="#19254d"/><stop offset="1" stop-color="#593c88"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdc92"/><stop offset="1" stop-color="#ff7a96"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#abbbea" stroke-opacity=".09"/>
+    </pattern>
+    <pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 0H8" stroke="#22254e" stroke-width="2"/>
+    </pattern>
+    <g id="spark" fill="#ecf1ff"><rect x="-2" y="-8" width="4" height="16"/><rect x="-8" y="-2" width="16" height="4"/></g>
+  </defs>
+  <rect width="1280" height="320" rx="22" fill="url(#sky)"/>
+  <rect width="1280" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="1018" cy="158" r="127" fill="url(#sun)"/>
+  <circle cx="1018" cy="158" r="127" fill="url(#scan)"/>
+  <path fill="#392f68" d="M480 320l185-84h44l100-92 85 77 41-24 34 8 66-49 61 39 61-64 123 84v60q0 45-45 45Z"/>
+  <path fill="#1e224c" d="M440 320l190-50 73 4 85-54 57 16 70-35 88 33 55-4 86-47 136 59v56a22 22 0 0 1-22 22Z"/>
+  <path fill="#0c142e" d="M290 320l350-33 42 5 152-29 88 15 71-9 68-1 116-31 103 20v41a22 22 0 0 1-22 22Z"/>
+  <g fill="#83f4cf"><path d="M62 55h8v8h8v8h-8v8h-8v-8h-8v-8h8Z"/><rect x="91" y="63" width="42" height="8"/><rect x="139" y="63" width="12" height="8"/></g>
+  <g font-family="DejaVu Sans, sans-serif" font-weight="bold">
+    <text x="54" y="158" font-size="82" letter-spacing="-5" fill="#f3f6ff">TotalGame</text>
+    <text x="56" y="221" font-size="55" letter-spacing="-2" fill="#83f4cf">Android Dev</text>
+    <text x="59" y="271" font-family="DejaVu Sans Mono,monospace" font-size="16" letter-spacing="3" fill="#c6d1ed">KOTLIN  /  SDK 36  /  ES + EN</text>
+  </g>
+  <g transform="translate(945 160) rotate(-12)">
+    <path d="M-70-61h140a54 54 0 0 1 54 42l20 89q6 44-31 44-15 0-27-15L55 61H-55l-31 38q-12 15-27 15-37 0-31-44l20-89a54 54 0 0 1 54-42Z" fill="#090f26" stroke="#0a1129" stroke-width="12"/>
+    <path d="M-70-71h140a54 54 0 0 1 54 42l20 89q6 44-31 44-15 0-27-15L55 51H-55l-31 38q-12 15-27 15-37 0-31-44l20-89a54 54 0 0 1 54-42Z" fill="#9cf9df" stroke="#10162f" stroke-width="8"/>
+    <rect x="-111" y="-57" width="222" height="94" rx="47" fill="#243052"/>
+    <path fill="#e1fff7" d="M-77-39h21v19h19V1h-19v19h-21V1h-19v-21h19Z"/>
+    <circle cx="52" cy="0" r="15" fill="#ff91a9"/><circle cx="82" cy="-23" r="15" fill="#ffce88"/>
+    <path d="M0-21 11-10 0 1-11-10Z" fill="#83f4cf"/>
+  </g>
+  <use href="#spark" x="696" y="91"/><use href="#spark" x="1165" y="77"/><use href="#spark" x="758" y="202"/>
+  <path d="m565 125 71-36m132-10 61-32m326 95 73-36" fill="none" stroke="#c6bbff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="636" cy="89" r="4" fill="#fff"/><circle cx="829" cy="47" r="4" fill="#fff"/><circle cx="1228" cy="106" r="4" fill="#fff"/>
+</svg>
