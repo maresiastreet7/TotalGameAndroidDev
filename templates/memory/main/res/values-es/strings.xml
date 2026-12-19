@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lumen Relay</string>
+    <string name="tile">%1$d</string>
+    <string name="score">Puntos %1$d   ·   Récord %2$d</string>
+    <string name="ready">Observa los destellos y toca los botones en el mismo orden.</string>
+    <string name="watch">Observa · %1$d de %2$d</string>
+    <string name="flash">Botón %3$d · %1$d de %2$d</string>
+    <string name="copy_tiles">Tu turno · %1$d de %2$d</string>
+    <string name="paused">En pausa</string>
+    <string name="over">Fin · Tocaba el %1$d</string>
+    <string name="play">Jugar</string>
+    <string name="again">Volver a jugar</string>
+    <string name="pause">Pausar</string>
+    <string name="resume">Reanudar</string>
+</resources>

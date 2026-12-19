@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TotalGame Studio · Android</title>
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<style>{{CSS}}</style>
+</head>
+<body>
+<header>
+<div class="bar wrap">
+<div class="brand">
+<svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true">
+<path fill="#bef76a" d="M7 3h22v4h4v22h-4v4H7v-4H3V7h4Z"/>
+<path fill="#141622" d="M7 13h3v-3h16v3h3v12h-4v-3H11v3H7Z"/>
+<path fill="#bef76a" d="M11 16h2v-2h2v2h2v2h-2v2h-2v-2h-2Zm10 1h2v2h-2Zm3-3h2v2h-2Z"/>
+</svg><b>TotalGame</b><span>Studio</span>
+</div>
+<nav>
+<button class="nav selected" id="createTab"><i data-icon="wand"></i><span data-i="create"></span></button>
+<button class="nav" id="historyTab"><i data-icon="folder"></i><span data-i="history"></span></button>
+<a class="nav" id="library" target="_blank" rel="noopener"><i data-icon="book"></i><span data-i="library"></span></a>
+</nav>
+<div class="bar-end">
+<button id="help"><i data-icon="help"></i><span data-i="guide"></span></button>
+<button id="language"><i data-icon="globe"></i><span>EN</span></button>
+</div>
+</div>
+</header>
+<main class="wrap">
+<section id="editor">
+<div class="heading">
+<h1 data-i="title"></h1>
+<div class="heading-actions">
+<button id="import"><i data-icon="upload"></i><span data-i="import"></span></button>
+<input type="file" id="upload" accept=".json,application/json" hidden>
+<button id="previewJump"><i data-icon="play"></i><span data-i="test"></span></button>
+</div>
+</div>
+<div class="workspace">
+<form id="builder">
+<div class="group">
+<h2><span class="step">01</span><span data-i="starter"></span></h2>
+<div class="covers">
+<button type="button" class="card" data-preset="game" aria-pressed="true">
+<svg viewBox="0 0 180 81" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="lumenSky" x2="0" y2="1"><stop stop-color="#452680"/><stop offset=".54" stop-color="#d24693"/><stop offset=".85" stop-color="#ff9564"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff5a2"/><stop offset="1" stop-color="#ffa15b"/></linearGradient>
+</defs>
+<path fill="url(#lumenSky)" d="M0 0h180v81H0z"/>
+<circle fill="url(#sun)" cx="90" cy="48" r="31"/>
+<path stroke="#ec6579" stroke-width="2" d="M59 40h62m-64 6h66m-66 6h66m-66 6h66"/>
+<path fill="#943973" d="M0 37l10 4 25-13 22 17 10-7 11 14 12 4 14-9 12-10 14 6 22-21 18 17 10-6v50H0z"/>
+<path fill="#432368" d="M0 22l20 7 28 24 10-5 24 11h20l29-15 10-9 12 5 27-16v60H0Z"/>
+<path fill="#201635" d="M0 38l24 5 16 15 36 5 14-2 23 3 37-16 30-7v40H0z"/>
+<path fill="#f57e8e" d="M78 60h22l-5 2 11 4-23 4 42 11H57l19-9 20-5-13-4Z"/>
+<g fill="#fff3d4"><path d="M27 8h2v3h3v2h-3v3h-2v-3h-3v-2h3ZM127 13h2v2h2v2h-2v2h-2v-2h-2v-2h2ZM52 23h2v2h-2zm17-14h2v2h-2z"/>
+<path d="m90 19 14 16-14 17-14-17Z"/></g>
+<path fill="#fc576f" d="m90 24 9 11-9 12-9-12Z"/><path fill="#fff4b1" d="m90 28 5 7-5 7-5-7Z"/>
+</svg>
+<strong>Lumen Relay</strong><small data-i="reflex"></small><i class="check" data-icon="check"></i>
+</button>
+<button type="button" class="card" data-preset="memory" aria-pressed="false">
+<svg viewBox="0 0 180 81" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="echoSky"><stop stop-color="#9849ff"/><stop offset="1" stop-color="#402674"/></radialGradient></defs>
+<path fill="url(#echoSky)" d="M0 0h180v81H0z"/>
+<path fill="none" stroke="#9971ea" stroke-opacity=".3" d="M0 17l130 65M0 49l66 33M30 0l150 75M90 0l90 45M0 45 90 0M0 75 150 0M50 82l130-65M114 82l66-33"/>
+<g stroke="#281e58" stroke-width="1.5" stroke-linejoin="round">
+<path fill="#7b52c6" d="m90 7 25 12v8L90 39 65 27v-8z"/><path fill="#dbc1ff" d="m90 7 25 12-25 12-25-12z"/>
+<path fill="#ce5a94" d="m61 22 25 12v9L61 55 36 43v-9z"/><path fill="#ff9ec8" d="m61 22 25 12-25 12-25-12z"/>
+<path fill="#377fbe" d="m119 22 25 12v9l-25 12-25-12v-9z"/><path fill="#69e1ef" d="m119 22 25 12-25 12-25-12z"/>
+<path fill="#8bb053" d="m90 40 25 12v10L90 74 65 62V52z"/><path fill="#d0ff8d" d="m90 40 25 12-25 12-25-12z"/>
+</g>
+<path fill="white" d="m90 40 3 8 10 4-10 3-3 8-3-8-10-3 10-4Z"/>
+<path fill="#dfceff" d="M30 12h2v4h4v2h-4v4h-2v-4h-4v-2h4zm115 39h2v4h4v2h-4v4h-2v-4h-4v-2h4zM49 60h3v3h-3zm77-49h3v3h-3z"/>
+</svg>
+<strong>Echo Tiles</strong><small data-i="memory"></small><i class="check" data-icon="check"></i>
+</button>
+<button type="button" class="card" data-preset="app" aria-pressed="false">
+<svg viewBox="0 0 180 81" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="tallySky" x2="0" y2="1"><stop stop-color="#2868b8"/><stop offset=".75" stop-color="#6ce8e7"/></linearGradient></defs>
+<path fill="url(#tallySky)" d="M0 0h180v81H0Z"/>
+<path fill="#d1ffff" d="M0 29h10v-6h9v-6h18v6h7v5h12v5H0Zm121-7h9v-5h12v-5h20v7h18v7h-59ZM52 10h12v3H52Z"/>
+<path fill="#45b4b1" d="M0 32h22v5h10v5h14v4h16v6h35v-4h18v-6h18v-5h11v-6h25v-6h11v56H0Z"/>
+<path fill="#185e84" d="M0 38h9v6h14v5h24v7h20v7h42v-9h22v-6h15v-7h21v-5h13v46H0Z"/>
+<path fill="#153856" d="M0 57h22v7h19v5h98v-5h20v-7h21v24H0Z"/>
+<g transform="translate(90 39) rotate(-8)">
+<rect x="-24" y="-25" width="48" height="55" rx="8" fill="#163656"/>
+<rect x="-24" y="-29" width="48" height="55" rx="8" fill="#f4fff6"/>
+<rect x="-10" y="-33" width="20" height="9" rx="3" fill="#a5ef6c" stroke="#185e84" stroke-width="2"/>
+<path fill="none" stroke="#25ad89" stroke-width="6" d="m-13-7 8 8 17-16"/>
+<path fill="#9acaca" d="M-14 8h28v3h-28zm0 7h20v3h-20Z"/>
+</g></svg>
+<strong>Pocket Tally</strong><small data-i="counter"></small><i class="check" data-icon="check"></i>
+</button>
+</div>
+</div>
+<div class="group">
+<h2><span class="step">02</span><span data-i="details"></span></h2>
+<div class="pair">
+<label><span data-i="name"></span><input id="name" required maxlength="60" autocomplete="off"></label>
+<label><span data-i="package"></span><input id="package" required maxlength="150" pattern="[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+" spellcheck="false" autocomplete="off"></label>
+</div>
+<label><span data-i="goal"></span><textarea rows="3" required maxlength="4000" id="goal"></textarea></label>
+<div class="split">
+<button class="subtle" type="button" id="questions"><i data-icon="sliders"></i><span data-i="customize"></span><span id="answers"></span></button>
+<button class="subtle" type="button" id="save"><i data-icon="download"></i>brief.json</button>
+</div>
+</div>
+<div class="group">
+<h2><span class="step">03</span><span data-i="generation"></span></h2>
+<div id="providers">
+<button type="button" data-provider="none"><i data-icon="layers"></i><span data-i="none"></span></button>
+<button type="button" data-provider="claude"><i class="claude" data-icon="burst"></i>Claude Code</button>
+<button type="button" data-provider="codex"><i class="codex" data-icon="term"></i>Codex</button>
+</div>
+<p class="muted note" id="providerNote"></p>
+<div class="build">
+<select id="target">
+<option value="source" data-i="source"></option>
+<option value="apk">ZIP + APK</option>
+<option value="bundle">ZIP + APK + AAB</option>
+</select>
+<button type="submit" class="primary" id="submit"><i data-icon="wand"></i><span></span></button>
+</div>
+<p role="alert" id="error" hidden></p>
+</div>
+</form>
+<aside id="preview">
+<div class="split preview-top"><strong><span class="dot"></span><span data-i="preview"></span></strong>
+<div class="actions"><button id="restart"><i data-icon="refresh"></i></button><button id="expand"><i data-icon="expand"></i></button></div></div>
+<div class="stage">
+<div class="phone">
+<div class="top-slot"></div>
+<div id="game"></div>
+<div class="chin"></div>
+</div>
+</div>
+<div class="preview-foot"><i data-icon="touch"></i><span data-i="hint"></span></div>
+</aside>
+</div>
+</section>
+<section id="history" hidden>
+<div class="heading"><h1 data-i="history"></h1><button id="back"><i data-icon="plus"></i><span data-i="title"></span></button></div>
+<div id="list"></div>
+</section>
+</main>
+<dialog id="modal"><div class="split modal-top"><h2 id="modalTitle"></h2><button id="close" aria-label="Cerrar / Close"><i data-icon="x"></i></button></div><div id="body"></div></dialog>
+<script type="module">
+{{GAMES}}
+const studio = {{DATA}}
+{{APP}}
+</script>
+</body>
+</html>

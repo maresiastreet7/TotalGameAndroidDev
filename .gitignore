@@ -15,3 +15,6 @@ brief.json
 *.p12
 *.apk
 *.aab
+
+/demo.html
+/dist/

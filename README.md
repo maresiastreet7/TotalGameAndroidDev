@@ -1,55 +1,63 @@
-<p align="center"><img src="docs/images/banner.svg" width="100%" alt="TotalGame Android Dev • Kotlin • SDK 36 • ES + EN"></p>
-
-<p align="center"><b>Español</b> · <a href="README.en.md">English</a>　 /　 <a href="docs/es/catalog.md">Catálogo</a> · <a href="docs/es/guide.md">Guía</a> · <a href="docs/es/research.md">Estudio</a> · <a href="docs/questionnaire.md">Cuestionario</a></p>
+<p align="center"><img src="docs/images/banner.svg" width="100%" alt="TotalGame Android Dev · Kotlin · SDK 36 · ES + EN"></p>
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a>　 /　 <a href="https://github.com/maresiastreet7/TotalGameAndroidDev/releases/latest">Descargas</a> · <a href="docs/es/tutorials.md">Tutoriales</a> · <a href="docs/es/guide.md">Instalación</a> · <a href="docs/es/catalog.md">Catálogo</a> · <a href="LICENSE">MIT</a></p>
 
 # TotalGameAndroidDev
 
-Convierte una idea en un proyecto Android que puedes abrir en Android Studio. Elige un juego o una app, define qué debe suceder y comprueba el resultado con pruebas, Lint y un APK. Si quieres que un agente implemente tu idea, activa la integración con Codex CLI.
+Crea juegos y aplicaciones Android desde el navegador de tu ordenador. Prueba las tres plantillas, describe tu idea y elige **Claude Code**, **Codex** o **Sin IA**. Descarga el proyecto para Android Studio y, si tienes el SDK, genera un APK de prueba y un AAB sin firma.
 
-**200 repositorios públicos** · **20 categorías** · **2 plantillas Kotlin** · **Español e inglés**
+[**Descarga la demo interactiva**](https://github.com/maresiastreet7/TotalGameAndroidDev/releases/latest/download/demo.html) y abre el archivo HTML en tu navegador. Puedes jugar y guardar un encargo `brief.json` sin instalar herramientas ni iniciar sesión.
 
-## Empieza por aquí
+![Diseñador local con las tres plantillas, opciones de IA y una partida de Lumen Relay](docs/images/designer-es.png)
 
-| Quieres… | Primer paso |
-| --- | --- |
-| Explorar motores, bibliotecas y herramientas | Abre el [catálogo comentado](docs/es/catalog.md) o busca con `python3 tg.py search "física"`. |
-| Preparar tu idea sin instalar Android Studio | Ejecuta `python3 tg.py studio` y abre el archivo local `studio.html`. Filtra repositorios y descarga tu `brief.json`. |
-| Probar un juego en Android | Compila **Lumen Relay**. Toca el rombo iluminado tantas veces como puedas en 20 segundos. |
-| Crear una app sencilla | Compila **Pocket Tally**. Cuenta tareas, deshaz errores y conserva el total sin conexión. |
-| Elegir entre Kotlin, Godot, libGDX y C++ | Consulta las [rutas de desarrollo](docs/es/research.md). |
+## Inicia el diseñador
 
-## De la idea al APK
-
-Con Python 3.10 o posterior puedes usar el catálogo, el cuestionario y el generador. Para compilar necesitas [JDK 21 y Android SDK 36](docs/es/guide.md). El proyecto incluye Gradle Wrapper.
+Descarga y extrae el [ZIP de la última versión](https://github.com/maresiastreet7/TotalGameAndroidDev/releases/latest) o clona el repositorio. Con Python 3.10 o posterior, ejecuta el siguiente comando desde la carpeta que contiene `tg.py`. En Windows puedes sustituir `python3` por `py -3`.
 
 ```sh
-git clone https://github.com/maresiastreet7/TotalGameAndroidDev.git
-cd TotalGameAndroidDev
+python3 tg.py designer
+```
+
+1. Abre `http://127.0.0.1:8765/` en el mismo ordenador. Conserva la terminal abierta. Para detener el servidor usa Ctrl+C.
+2. Elige una plantilla o importa tu JSON. Escribe el nombre, el identificador de Android y el objetivo. Ajusta el [cuestionario](docs/questionnaire.md) para especificar controles, dificultad, privacidad y criterios de aceptación.
+3. Selecciona la forma de creación y los archivos de salida. Pulsa **Crear proyecto**. En **Mis proyectos** puedes consultar el registro, cancelar una ejecución y descargar los resultados. El trabajo se guarda en `out/designer/`.
+4. Prueba el APK en un dispositivo o emulador. La vista del navegador reproduce la plantilla inicial. Los cambios de la IA se verifican en el proyecto generado.
+
+| Modo | Qué hace | Qué necesitas |
+| --- | --- | --- |
+| Sin IA | Personaliza el nombre y el identificador de la plantilla y guarda la idea en `PLAN.md`. | Python para exportar código. |
+| Claude Code | Edita los archivos del proyecto y redacta `DELIVERY.md`. El generador ejecuta Gradle por separado. | [Claude Code](https://code.claude.com/docs/es/setup) 2.1.248 o posterior y `claude auth login`. |
+| Codex | Implementa tu idea dentro del proyecto y redacta `DELIVERY.md`. | [Codex CLI](https://developers.openai.com/codex/cli/) y `codex login`. |
+
+El diseñador usa las sesiones de la terminal. **No pegues claves en el formulario.** El proveedor elegido recibe contexto de tu proyecto y puede cobrar por uso. Usa encargos de confianza. [Seguridad y privacidad](SECURITY.md).
+
+## Prueba un ejemplo
+
+| Plantilla | Qué puedes hacer | Encargo |
+| --- | --- | --- |
+| Lumen Relay | Toca el rombo iluminado tantas veces como puedas en 20 segundos. | [game.json](examples/game.json) |
+| Echo Tiles | Memoriza los destellos y repite una secuencia cada vez más larga. | [memory.json](examples/memory.json) |
+| Pocket Tally | Cuenta tareas y deshaz errores sin perder el total al salir. | [app.json](examples/app.json) |
+
+Para compilar instala [JDK 21, SDK 36 y Build Tools 35.0.0](docs/es/guide.md). Gradle Wrapper viene incluido. El primer arranque descarga dependencias.
+
+```sh
 python3 tg.py doctor
-python3 tg.py run --brief examples/game.json --out out/lumen
-python3 tg.py run --brief examples/app.json --out out/tally
+python3 tg.py run --brief examples/memory.json --out out/echo --bundle
 ```
 
-El APK del juego queda en `out/lumen/app/build/outputs/apk/debug/app-debug.apk`. Añade `--bundle` al crear el proyecto para generar también el AAB sin firma. Usa una carpeta nueva en cada creación. Para repetir las comprobaciones ejecuta `python3 tg.py check out/lumen`.
+El APK queda en `out/echo/app/build/outputs/apk/debug/app-debug.apk`. Para volver a comprobar el proyecto ejecuta `python3 tg.py check out/echo --bundle`. Usa directorios nuevos al generar para conservar los anteriores.
 
-## Dale instrucciones a la IA
-
-Con [Codex CLI](https://developers.openai.com/codex/cli/) instalado y autenticado puedes dar una instrucción directa.
+## Automatiza una idea con IA
 
 ```sh
-python3 tg.py run --type game --name "Pulso" --package dev.example.pulso --goal "Crea un juego de memoria con cuatro luces. Amplía la secuencia al acertar, guarda el récord y permite repetir al perder." --out out/pulso --codex
+python3 tg.py run --preset memory --name "Pulso" --package dev.example.pulso --goal "Añade tres niveles de velocidad que pueda elegir antes de jugar. Mantén un récord por nivel." --out out/pulso --claude --bundle
 ```
 
-Para especificar controles, público, privacidad, dificultad o pruebas de aceptación, usa el [cuestionario](docs/questionnaire.md) antes de generar.
+Puedes sustituir `--claude` por `--codex`. Si solo necesitas código, usa `new` en lugar de `run` y omite `--bundle`. Con `run`, el generador ejecuta pruebas, Lint y compilación. Si falla Gradle tras la intervención del agente, solicita una corrección y repite la verificación una vez. Revisa los cambios y el informe de entrega.
 
-```sh
-python3 tg.py ask --type game --lang es --out brief.json
-python3 tg.py run --brief brief.json --out out/mi-juego --codex --bundle
-```
+[**Tutoriales**](docs/es/tutorials.md) · [Configurar y resolver fallos](docs/es/guide.md) · [Elegir motor](docs/es/research.md) · [Catálogo descargable](https://github.com/maresiastreet7/TotalGameAndroidDev/releases/latest/download/studio.html)
 
-El agente recibe un plan con supuestos identificados. Después de implementar, el comando ejecuta las comprobaciones y permite un intento de reparación si Gradle falla. Revisa `DELIVERY.md` y prueba el juego en tu dispositivo. **Sin `--codex` se compila la plantilla de ejemplo** con tu nombre, identificador y plan. También puedes usar [otro asistente](docs/es/guide.md).
-
-## Explora por tarea
+## 200 repositorios en 20 categorías
 
 [Arquitectura](docs/es/catalog.md#s01) · [Motores](docs/es/catalog.md#s02) · [Interfaz](docs/es/catalog.md#s03) · [Datos](docs/es/catalog.md#s04) · [Red](docs/es/catalog.md#s05) · [Gráficos y física](docs/es/catalog.md#s06) · [Audio y vídeo](docs/es/catalog.md#s07) · [Pruebas](docs/es/catalog.md#s08) · [Gradle](docs/es/catalog.md#s09) · [Distribución](docs/es/catalog.md#s10)
 

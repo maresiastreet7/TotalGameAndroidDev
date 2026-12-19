@@ -37,10 +37,10 @@ La revisión del **19 de diciembre de 2026** abarca 200 repositorios públicos �
 | 120 Apache-2.0 y 39 MIT | Verifica licencia y avisos de la etiqueta exacta. Los nombres son los que detectó GitHub. |
 | 15 con otras licencias identificadas y 26 por revisar | Revisa los términos de cada componente. Cuando la licencia no esté clara, limita el uso a consulta hasta aclarar derechos. |
 
-Los grupos de actividad y licencia se solapan. La fecha es `pushed_at`, no una garantía de mantenimiento. El estudio no incluye auditorías legales ni de seguridad de cada repositorio. La validación de compilación cubre los dos proyectos generados. No se descargan ni ejecutan las otras herramientas al usar el generador.
+Los grupos de actividad y licencia se solapan. La fecha es `pushed_at`, no una garantía de mantenimiento. El estudio no incluye auditorías legales ni de seguridad de cada repositorio. La validación de compilación cubre los tres proyectos generados. No se descargan ni ejecutan las otras herramientas al usar el generador.
 
 ## Preguntas y automatización
 
 El [cuestionario](../questionnaire.md) combina historias y criterios de aceptación de GitHub Spec Kit, escenarios de calidad de arc42, preguntas de diseño de juegos y guías de Android sobre privacidad, accesibilidad y rendimiento. Sus [18 preguntas](../../catalog/questions.json) incluyen 12 comunes, 4 exclusivas de juegos y 2 de apps. La IA debe resolver primero lo que pueda deducir del encargo, marcar supuestos reversibles y aislar las decisiones que requieran autorización.
 
-La [matriz de integración continua](../../.github/workflows/verify.yml) genera ambos ejemplos desde cero, ejecuta las pruebas de Kotlin y de interfaz, analiza con Lint y guarda artefactos temporales. En la primera instalación la imagen de Robolectric se descarga mediante Gradle. Esta vía permite reutilizar su caché y configuración de red. Las pruebas de carga, GPU, tacto físico y compatibilidad entre fabricantes requieren dispositivos.
+La [matriz de integración continua](../../.github/workflows/verify.yml) genera los tres ejemplos desde cero, ejecuta las pruebas de Kotlin y de interfaz, analiza con Lint y guarda artefactos temporales. En la primera instalación la imagen de Robolectric se descarga mediante Gradle. Esta vía permite reutilizar su caché y configuración de red. Las pruebas de carga, GPU, tacto físico y compatibilidad entre fabricantes requieren dispositivos.

@@ -14,6 +14,8 @@ import sys
 import unicodedata
 from xml.sax.saxutils import escape
 
+from tools.providers import agent_command
+
 ROOT = Path(__file__).resolve().parent
 BASE = ROOT / "templates/android"
 WRAPPER_SHA = "81a82aaea5abcc8ff68b3dfcb58b3c3c429378efd98e7433460610fecd7ae45f"
@@ -44,7 +46,10 @@ def validate(data):
             raise ValueError(f"{key} — Campo obligatorio / Required field")
     if data["lang"] not in ("es", "en") or data["type"] not in ("game", "app"):
         raise ValueError("lang = es | en, type = game | app")
-    allowed = {"lang", "type", "name", "package"} | {q["key"] for q in questions(data["type"])}
+    presets = ("game", "memory") if data["type"] == "game" else ("app",)
+    if data.get("preset", data["type"]) not in presets:
+        raise ValueError("Plantilla incompatible / Incompatible preset")
+    allowed = {"lang", "type", "name", "package", "preset"} | {q["key"] for q in questions(data["type"])}
     for key, value in data.items():
         if key not in allowed or not isinstance(value, str) or len(value) > 4000:
             raise ValueError(f"{key} — Campo o texto no válido / Invalid field or text")
@@ -88,6 +93,13 @@ def plan(data):
     for q in questions(data["type"]):
         label, default = q[lang]
         answer = data.get(q["key"], "").strip()
+        if data.get("preset") == "memory":
+            if q["key"] == "loop":
+                default = ("Repite una secuencia cada vez más larga. Un error acaba la ronda."
+                           if lang == "es" else "Repeat a growing sequence. One mistake ends the round.")
+            elif q["key"] == "progress":
+                default = ("Añade una casilla por ronda y guarda el récord local."
+                           if lang == "es" else "Add one tile per round and keep a local best.")
         mark = "" if answer else (" · Supuesto" if lang == "es" else " · Assumption")
         items.extend([f"## {label}{mark}", "", answer or default, ""])
     return "\n".join(items)
@@ -101,7 +113,10 @@ def verify_wrapper(project):
 
 def copy_project(project, data):
     package = data["package"]
+    preset = data.get("preset", data["type"])
     verify_wrapper(BASE)
+    for name in ("LICENSE", "CLAUDE.md"):
+        shutil.copy2(ROOT / name, project / name)
     for name in (".gitignore", "gradlew", "gradlew.bat", "gradle.properties",
                  "settings.gradle.kts", "build.gradle.kts"):
         shutil.copy2(BASE / name, project / name)
@@ -109,10 +124,10 @@ def copy_project(project, data):
     (project / "gradlew").chmod(0o755)
     sources = {"app/build.gradle.kts": BASE / "app/build.gradle.kts"}
     for path in (BASE / "app/src").rglob("*"):
-        if path.is_file() and not (data["type"] == "app" and path.name in ("Round.kt", "RoundTest.kt")):
+        if path.is_file() and not (preset != "game" and path.name in ("Round.kt", "RoundTest.kt")):
             sources[path.relative_to(BASE).as_posix()] = path
-    if data["type"] == "app":
-        overlay = ROOT / "templates/app"
+    if preset != "game":
+        overlay = ROOT / "templates" / preset
         for path in overlay.rglob("*"):
             if path.is_file():
                 sources["app/src/" + path.relative_to(overlay).as_posix()] = path
@@ -145,7 +160,7 @@ def generate(project, data):
     print(f"Proyecto / Project → {project.resolve()}", flush=True)
 
 
-def doctor():
+def requirements():
     sdk = os.getenv("ANDROID_HOME") or os.getenv("ANDROID_SDK_ROOT")
     java = os.getenv("JAVA_HOME")
     javac = Path(java) / "bin/javac" if java else shutil.which("javac")
@@ -160,14 +175,21 @@ def doctor():
         "ANDROID_HOME · platforms;android-36": bool(sdk and (Path(sdk) / "platforms/android-36/android.jar").is_file()),
         "ANDROID_HOME · build-tools;35.0.0": bool(sdk and (Path(sdk) / "build-tools/35.0.0/source.properties").is_file()),
     }
+    return checks
+
+
+def doctor():
+    checks = requirements()
     for item, ok in checks.items():
         print("[OK]" if ok else "[FALTA / MISSING]", item)
     print("Codex CLI (opcional / optional)", shutil.which("codex") or "—")
+    print("Claude Code (opcional / optional)", shutil.which("claude") or "—")
     return all(checks.values())
 
 
 def check(project, bundle=False, *, capture=False):
     verify_wrapper(project)
+    print("Gradle / Android", flush=True)
     tasks = ["testDebugUnitTest", "lintDebug", "assembleDebug"]
     if bundle:
         tasks.append("bundleRelease")
@@ -194,7 +216,7 @@ def check(project, bundle=False, *, capture=False):
         print(f"{path} · SHA-256 {hashlib.sha256(path.read_bytes()).hexdigest()}")
 
 
-def implement(project, lang, *, repair=False):
+def implement(project, lang, *, provider="codex", repair=False):
     prompt = (
         "Lee AGENTS.md y PLAN.md. Implementa el objetivo completo dentro de este proyecto. "
         "Verifica los criterios de aceptación y registra pruebas, supuestos y pendientes en DELIVERY.md."
@@ -206,7 +228,14 @@ def implement(project, lang, *, repair=False):
         prompt += (" Corrige el fallo de Gradle registrado en build/tg-check.log sin eliminar pruebas."
                    if lang == "es" else
                    " Fix the Gradle failure in build/tg-check.log without deleting tests.")
-    subprocess.run(["codex", "exec", "--sandbox", "workspace-write", "--skip-git-repo-check", prompt],
+    if provider == "claude":
+        prompt += (" Utiliza solo herramientas de archivos. La verificación con Gradle es externa. "
+                   "Indica las verificaciones pendientes. Mantén intactos los scripts de compilación."
+                   if lang == "es" else
+                   " Use file tools only. Gradle verification is external. "
+                   "Record pending checks. Keep build scripts intact.")
+    print(f"IA / AI → {provider}", flush=True)
+    subprocess.run(agent_command(provider, prompt),
                    cwd=project, check=True, stdin=subprocess.DEVNULL)
     report = project / "DELIVERY.md"
     if not report.is_file() or not report.read_text(encoding="utf-8").strip():
@@ -217,32 +246,34 @@ def create(args):
     data = load(args.brief) if args.brief else {}
     if not isinstance(data, dict):
         raise ValueError("JSON no válido / Invalid JSON")
-    for key in ("type", "lang", "goal", "name", "package"):
+    for key in ("type", "lang", "goal", "name", "package", "preset"):
         if getattr(args, key) is not None:
             data[key] = getattr(args, key)
-    data.setdefault("type", "game")
+    data.setdefault("type", "app" if data.get("preset") == "app" else "game")
     data.setdefault("lang", "es")
-    data.setdefault("name", "Lumen Relay" if data["type"] == "game" else "Pocket Tally")
+    names = {"game": "Lumen Relay", "memory": "Echo Tiles", "app": "Pocket Tally"}
+    data.setdefault("name", names.get(str(data.get("preset", data["type"])), "Demo"))
     data.setdefault("package", "dev.example.demo")
     validate(data)
-    if args.command == "run":
-        if not doctor():
-            raise ValueError("Revisa el entorno / Check environment")
-        if args.codex and not shutil.which("codex"):
-            raise ValueError("Instala Codex CLI / Install Codex CLI")
+    if args.command == "run" and not doctor():
+        raise ValueError("Revisa el entorno / Check environment")
+    if args.provider and not shutil.which(args.provider):
+        raise ValueError(f"Instala el agente / Install agent → {args.provider}")
     generate(args.out, data)
-    if args.command == "run":
-        if args.codex:
-            implement(args.out, data["lang"])
-            try:
-                check(args.out, args.bundle, capture=True)
-            except subprocess.CalledProcessError:
-                print("Reintento de Gradle con IA / Retrying Gradle with AI", flush=True)
-                implement(args.out, data["lang"], repair=True)
-                check(args.out, args.bundle)
-        else:
-            print("Solo plantilla, sin IA / Starter only, AI disabled", flush=True)
-            check(args.out, args.bundle)
+    if args.provider:
+        implement(args.out, data["lang"], provider=args.provider)
+    if args.command == "new":
+        return
+    if not args.provider:
+        print("Solo plantilla, sin IA / Starter only, AI disabled", flush=True)
+        check(args.out, args.bundle)
+        return
+    try:
+        check(args.out, args.bundle, capture=True)
+    except subprocess.CalledProcessError:
+        print("Reintento de Gradle con IA / Retrying Gradle with AI", flush=True)
+        implement(args.out, data["lang"], provider=args.provider, repair=True)
+        check(args.out, args.bundle)
 
 
 def normalize(text):
@@ -259,13 +290,17 @@ def search(args):
                 print(f"https://github.com/{item['repo']} · {item['license']}{status}", *item[args.lang], sep="\n  ")
 
 
-def studio(path):
+def catalog_page():
     html = (ROOT / "tools/studio.html").read_text(encoding="utf-8")
     html = html.replace("{{banner}}", (ROOT / "docs/images/banner.svg").read_text(encoding="utf-8"))
     for key in ("projects", "questions"):
         value = json.dumps(load(ROOT / f"catalog/{key}.json"), ensure_ascii=False)
         html = html.replace("{{" + key + "}}", value.replace("<", "\\u003c"))
-    write_new(path, html)
+    return html
+
+
+def studio(path):
+    write_new(path, catalog_page())
 
 
 def main():
@@ -274,6 +309,11 @@ def main():
     commands.add_parser("doctor", help="Diagnóstico / Check prerequisites")
     editor = commands.add_parser("studio", help="Catálogo y formulario local / Offline catalog and form")
     editor.add_argument("--out", type=Path, default=Path("studio.html"))
+    gui = commands.add_parser("designer", help="Estudio de creación local / Local game designer")
+    gui.add_argument("--port", type=int, default=8765)
+    gui.add_argument("--out", type=Path, default=ROOT / "out/designer")
+    demo = commands.add_parser("demo", help="Demo interactiva sin conexión / Interactive offline demo")
+    demo.add_argument("--out", type=Path, default=Path("demo.html"))
     find = commands.add_parser("search", help="Buscar repositorios / Search repositories")
     find.add_argument("query")
     find.add_argument("--lang", choices=["es", "en"], default="es")
@@ -289,10 +329,14 @@ def main():
         sub.add_argument("--type", choices=["app", "game"])
         sub.add_argument("--lang", choices=["es", "en"])
         sub.add_argument("--package")
+        sub.add_argument("--preset", choices=["game", "memory", "app"])
         sub.add_argument("--name")
         sub.add_argument("--out", type=Path, required=True)
+        agents = sub.add_mutually_exclusive_group()
+        for provider, label in (("codex", "Codex CLI"), ("claude", "Claude Code")):
+            agents.add_argument("--" + provider, dest="provider", action="store_const", const=provider,
+                                help=f"Implementar con {label} / Implement with {label}")
         if name == "run":
-            sub.add_argument("--codex", action="store_true", help="Implementar con Codex CLI / Implement with Codex CLI")
             sub.add_argument("--bundle", action="store_true", help="Generar AAB sin firma / Build unsigned AAB")
     verify = commands.add_parser("check", help="Verificar proyecto / Verify project")
     verify.add_argument("project", type=Path)
@@ -300,7 +344,13 @@ def main():
     args = parser.parse_args()
     if args.command == "doctor":
         return 0 if doctor() else 1
-    if args.command == "ask":
+    if args.command == "designer":
+        from tools.designer_server import serve
+        serve(args.out, args.port)
+    elif args.command == "demo":
+        from tools.designer_server import page
+        write_new(args.out, page())
+    elif args.command == "ask":
         ask(args)
     elif args.command == "studio":
         studio(args.out)

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lumen Relay</string>
+    <string name="tile">%1$d</string>
+    <string name="score">Score %1$d   ·   Best %2$d</string>
+    <string name="ready">Watch the flashes, then tap the same tiles in order.</string>
+    <string name="watch">Watch · %1$d of %2$d</string>
+    <string name="flash">Tile %3$d · %1$d of %2$d</string>
+    <string name="copy_tiles">Your turn · %1$d of %2$d</string>
+    <string name="paused">Paused</string>
+    <string name="over">Game over · Next was %1$d</string>
+    <string name="play">Play</string>
+    <string name="again">Play again</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+</resources>

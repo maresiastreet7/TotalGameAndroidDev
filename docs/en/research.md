@@ -37,10 +37,10 @@ The **19 December 2026** review covers 200 unique public repositories in 20 area
 | 120 Apache-2.0 and 39 MIT | Check the license and notices on the exact tag. Labels come from GitHub detection. |
 | 15 other identified licenses and 26 needing review | Check each component’s terms. Limit unclear projects to research until rights are clear. |
 
-Activity and license groups overlap. The date comes from `pushed_at` and cannot guarantee maintenance. The study does not include legal or security audits of each repository. Build validation covers both generated projects. The generator does not download or execute the other tools.
+Activity and license groups overlap. The date comes from `pushed_at` and cannot guarantee maintenance. The study does not include legal or security audits of each repository. Build validation covers all three generated projects. The generator does not download or execute the other tools.
 
 ## Discovery and automation
 
 The [questionnaire](../questionnaire.md) combines user stories and acceptance criteria from GitHub Spec Kit, arc42 quality scenarios, game design questions and Android guidance on privacy, accessibility and performance. Its [18 questions](../../catalog/questions.json) include 12 shared, 4 game-specific and 2 app-specific prompts. Agents should first use information available in the request, flag reversible assumptions and isolate decisions requiring authorization.
 
-The [continuous integration matrix](../../.github/workflows/verify.yml) creates both examples from scratch, runs Kotlin and UI tests, analyzes them with Lint and stores temporary artifacts. Gradle downloads the Robolectric image on first use to reuse its cache and network configuration. Load, GPU, physical touch and manufacturer compatibility checks require devices.
+The [continuous integration matrix](../../.github/workflows/verify.yml) creates all three examples from scratch, runs Kotlin and UI tests, analyzes them with Lint and stores temporary artifacts. Gradle downloads the Robolectric image on first use to reuse its cache and network configuration. Load, GPU, physical touch and manufacturer compatibility checks require devices.

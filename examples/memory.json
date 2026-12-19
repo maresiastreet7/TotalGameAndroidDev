@@ -1,0 +1,9 @@
+{
+  "type": "game",
+  "preset": "memory",
+  "lang": "es",
+  "name": "Echo Tiles",
+  "package": "dev.totalgame.echo",
+  "goal": "Memoriza y repite en orden los destellos de cuatro botones numerados.",
+  "acceptance": "La secuencia empieza con un destello y crece con cada acierto completo. Se puede pausar y reanudar. Un error termina la partida y permite volver a jugar sin perder el récord local."
+}
